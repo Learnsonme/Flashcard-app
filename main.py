@@ -4,7 +4,15 @@ from sqlalchemy.orm import sessionmaker
 from pydantic import BaseModel
 from passlib.context import CryptContext
 from jose import jwt
+from dotenv import load_dotenv
+from fastapi import Depends, HTTPException
+from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
+import os
 
+
+security = HTTPBearer()
+load_dotenv()
+SECRET_KEY = os.getenv("SECRET_KEY")
 SECRET_KEY = "This is confidental"
 Algorithm = "HS256"
 
@@ -65,3 +73,10 @@ def login(request: LoginRequest):
         return {"message":"Successful login","token":login_token}
     else:
         return {"message":"Invalid password"}
+    
+@app.get("/protected-example")
+def protected_route(credentials: HTTPAuthorizationCredentials = Depends(security)):
+    token = credentials.credentials
+    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
+    user_id = decoded["user_id"]
+    return {"message": f"You are user {user_id}"}
