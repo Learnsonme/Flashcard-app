@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from models import Subject , engine, Card, Topic, User
+from models import Subject , engine, Card, Topic, User, Progress
 from sqlalchemy.orm import sessionmaker
 from pydantic import BaseModel
 from passlib.context import CryptContext
@@ -8,7 +8,14 @@ from dotenv import load_dotenv
 from fastapi import Depends, HTTPException
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 import os
+from fastapi.middleware.cors import CORSMiddleware
 
+app.add_middleware(
+    CORSMiddleware, 
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+    )
 
 security = HTTPBearer()
 load_dotenv()
@@ -23,6 +30,10 @@ class SignupRequest(BaseModel):
 class LoginRequest(BaseModel):
     email: str
     password : str
+
+class ProgressRequest(BaseModel):
+    card_id: int
+    correct: bool
 
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 app = FastAPI()
@@ -80,3 +91,24 @@ def protected_route(credentials: HTTPAuthorizationCredentials = Depends(security
     decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
     user_id = decoded["user_id"]
     return {"message": f"You are user {user_id}"}
+
+@app.post("/progress")
+def progress_tracking(request: ProgressRequest, credentials: HTTPAuthorizationCredentials = Depends(security)):
+    token = credentials.credentials
+    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
+    user_id = decoded["user_id"]
+    session = Session()
+    card_exist = session.query(Progress).filter_by(card_id=request.card_id, user_id=user_id).first()
+    if card_exist == None:
+        if request.correct:
+            session.add(Progress(user_id=user_id, card_id=request.card_id, times_seen= +1, times_correct= +1))
+        else:
+            session.add(Progress(user_id=user_id, card_id=request.card_id, times_seen= +1, times_correct=0))
+    else:
+        card_exist.times_seen += 1
+        if request.correct:
+            card_exist.times_correct += 1
+        session.add(card_exist)
+    session.commit()
+    session.close()
+    return {"message":"Progress updated!"}
