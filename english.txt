@@ -1,0 +1,252 @@
+#separator:tab
+#html:true
+Simile:&nbsp;	&nbsp;A comparison like using 'like' or 'as'<br>Example: The wind screamed like a wild animal.<br>Effect: Makes descriptions vivid and relatable
+Metaphor:&nbsp;	Saying something is unlike&nbsp; without like/as<br>Example: His mind was a prison.<br>Effect: Creates strong, symbolic imagery
+Personification:	&nbsp;Giving human qualities to non-human things<br>Example: The city never slept.<br>Effect: Adds emotion or energy to descriptions
+Alliteration:	Repetition of the same starting consonant sound<br>Example: She silently slipped through the street.<br>Effect: Adds rhythm and emphasis
+Repetition:&nbsp;	Repeating words or phrases<br>Example: No home, no food, no future.<br>Effect: Emphasises urgency or emotion
+Emotive Language:&nbsp;	Words that evoke strong feelings<br>Example: Abandoned children cry for help.<br>Effect: Engages reader’s emotions
+Rule of Three:&nbsp;	The Rule of Three is when ideas or words are grouped in threes to make writing more effective, memorable, and persuasive<br>Example: Cold, hungry, and alone.<br>Effect: Makes writing memorable and persuasive
+Hyperbole:&nbsp;	Exaggeration for effect<br>Example: It took forever to get there.<br>Effect: Emphasises intensity or emotion
+Imagery:&nbsp;	Descriptive language appealing to senses<br>Example: The sweet scent of jasmine filled the warm night air.<br>Effect: Helps reader visualise or feel the scene
+Rhetorical Question:	&nbsp;A question asked for effect, not an answer<br>Example: Can we really ignore this any longer?<br>Effect: Makes the reader think or feel involved
+Short Sentence:&nbsp;	Brief sentence for impact<br>Example: Gone.<br>Effect: Builds tension or emphasises a point
+Direct Address:&nbsp;	Speaking directly to the reader<br>Example: You have the power to change the world.<br>Effect: Involves the reader directly
+Anecdote:&nbsp;	A short personal story<br>Example: When I was six, I saw poverty for the first time.<br>Effect: Makes writer relatable and trustworthy
+Facts and Statistics:&nbsp;	Real, provable information<br>Example: 1 in 5 students struggle with mental health.<br>Effect: Adds credibility to arguments
+Contrast / Juxtaposition:&nbsp;	Placing opposite ideas together<br>Example: She smiled while her world fell apart.<br>Effect: Highlights difference or irony
+Onomatopoeia:&nbsp;	Word that imitates sound<br>Example: The twig snapped underfoot.<br>Effect: Creates sensory engagement
+Pathetic Fallacy:&nbsp;	&nbsp;Using weather to reflect emotion<br>Example: The rain fell like tears on the window.<br>Effect: Sets mood or foreshadows events
+Symbolism:	Object representing deeper meaning<br>Example: The broken mirror reflected his shattered life.<br>Effect: Adds deeper layers of interpretation
+Front	Back
+What are the 9 main word classes (parts of speech)?	"<li><div><strong>Noun</strong> –</div>
+</li>
+<li>
+<div><strong>Pronoun</strong> –&nbsp;</div>
+</li>
+<li>
+<div><strong>Adjective</strong> –&nbsp;</div>
+</li>
+<li>
+<div><strong>Verb</strong> –</div>
+</li>
+<li>
+<div><strong>Adverb</strong> –</div>
+</li>
+<li>
+<div><strong>Preposition</strong> –&nbsp;</div>
+</li>
+<li>
+<div><strong>Conjunction</strong> – .</div>
+</li>
+<li>
+<div><strong>Determiner</strong> –&nbsp;</div>
+</li>
+<li>
+<div><strong>Interjection</strong> –</div></li>"
+What is a noun?	 A word that names a person
+What is a pronoun?	 A word that replaces a noun (e.g. he
+What is a verb?	 A word that expresses an action
+What is an adjective?	 A word that describes a noun (e.g. blue
+What is an adverb?	 A word that describes a verb
+What is a preposition?	 A word that shows relationship between a noun/pronoun and another word (e.g. in
+What is a conjunction?	 A word that joins words
+What is a determiner?	 A word that introduces a noun and gives information (e.g. the
+What is an interjection?	 A word or phrase expressing sudden feeling (e.g. oh!
+What are the 4 main types of sentences?	"<li><div><strong>Declarative</strong> →</div>
+</li>
+<li>
+<div><strong>Interrogative</strong> →&nbsp;</div>
+</li>
+<li>
+<div><strong>Imperative</strong> →&nbsp;</div>
+</li>
+<li>
+<div><strong>Exclamative</strong> →</div></li>"
+What is a declarative sentence?	 A sentence that makes a statement or expresses an idea (e.g. The sky is blue.)
+What is an interrogative sentence?	 A sentence that asks a question (e.g. What time is it?)
+What is an imperative sentence?	 A sentence that gives a command
+What is an exclamatory sentence?	 A sentence that shows strong emotion (e.g. What a beautiful day!)
+What are the 3 main sentence structures?	 Simple<br>Complex&nbsp;<br>Compound
+What is a simple sentence?	 A sentence with one independent clause (e.g. I like pizza.)
+What is a compound sentence?	 A sentence with two independent clauses joined by a conjunction (e.g. I like pizza
+What is a complex sentence?	 A sentence with one independent clause and at least one dependent clause (e.g. I like pizza because it tastes good.)
+What is a subject in a sentence?	 The part of the sentence that tells us who or what the sentence is about
+What is a predicate in a sentence?	 The part of the sentence that tells us what the subject does or is
+Oxymoron	"An oxymoron is a figure of speech where <strong>two opposite or contradictory words</strong> are placed together for effect.<br><li><div><em>Deafening silence</em></div>
+</li>
+<li>
+<div><em>Bittersweet</em></div>
+</li>
+<li>
+<div><em>Living dead</em></div></li><li><div><div> <strong>Effect:</strong></div>
+<ul>
+<li>
+<div>Creates contrast or irony.</div>
+</li>
+<li>
+<div>Makes the reader pause and think.</div>
+</li>
+<li>
+<div>Adds depth and dramatic tension to writing.</div></li></ul></div></li>"
+Cyclical Structure	A cyclical structure is when a text <strong>ends in a similar way to how it began</strong>, creating a sense of completeness or inevitability.
+Climactic sentence	Builds to a powerful end.
+Compound-complex sentences.	A <strong>compound–complex sentence</strong> is a sentence that contains <strong>at least two independent clauses</strong> (like a compound sentence) and <strong>at least one dependent/subordinate clause</strong> (like a complex sentence).
+What is&nbsp;<b>Denotation</b>?	"<ul><li><div>The <strong>literal, dictionary definition</strong> of a word.</div></li></ul><ul><li><div>It’s the straightforward, objective meaning.</div></li></ul><ul><li>
+<div>Example: The word <strong>""snake""</strong> → <em>a long, legless, reptile.</em></div></li></ul>
+"
+What is&nbsp;<b>Connotation</b>?	"<ul><li><div>The <strong>emotional, cultural, or implied meaning</strong> that people attach to a word.</div></li></ul><ul><li>
+<div>It goes beyond the dictionary definition.</div></li></ul><ul><li>
+<div>Example: The word <strong>""snake""</strong> → <em>danger, betrayal, evil, slyness.</em></div></li></ul>
+
+"
+What is&nbsp;<b>Explicit</b>?	"<ul><li>Something that is <strong>stated clearly and directly</strong>, leaving no room for doubt or interpretation.</li><li>Example: <em>The teacher explicitly said the test is on Friday.</em></li></ul>
+<br>"
+What is&nbsp;<b>Implicit&nbsp;</b>?	"<li><div>Something that is <strong>implied or suggested</strong>, not directly stated, but understood from context.</div>
+</li>
+<li>
+<div>Example: <em>When she frowned at the messy room, it was implicit that she wanted it cleaned.</em></div></li>"
+What effects does Ellipsis bring ?	Suspense / Mystery<br><div><strong>Uncertainty / Hesitation</strong></div><div>Omission / Silence<strong><br></strong></div><div>Stream of thought / Incomplete ideas<br></div><div><div><strong>Shift in focus</strong></div></div>
+Colon ( : )	"<ul><li>Introduces a list, explanation, or quotation.</li><li>
+<div>Example: <em>You need three things: patience, practice, and persistence.</em></div>
+</li><li>
+<div>Connects two clauses when the second explains the first.</div>
+</li><li>Example: <em>He got what he wanted: success.</em></li></ul>
+
+
+"
+Semicolon ( ; )	"<ul><li><div>Links two closely related independent clauses.</div>
+</li><li>
+<div>Example: <em>I have a test tomorrow; I can’t go out tonight.</em></div>
+</li><li>
+<div>Separates complex list items.</div>
+</li><li>
+<div>Example: <em>We travelled to Paris, France; Rome, Italy; and Madrid, Spain.</em></div></li></ul>
+
+
+"
+<strong>En dash ( – )</strong>:	shows a range (<em>10–20 pages</em>) or connection (<em>London–Paris train</em>).
+Em dash ( — )	"<ul><li><div>adds emphasis, extra info, or a break in thought.</div>
+</li><li>
+<div>Example: <em>He was late — as usual.</em></div></li></ul>
+"
+Hyphen ( - )	"<ul><li><div>Joins words together.</div>
+</li><li>
+<div>Example: <em>well-known author, mother-in-law.</em></div>
+</li><li>
+<div>Used in numbers (<em>twenty-one</em>).</div></li></ul>
+
+"
+State 7 point starters	"<ul><li><div>Furthermore</div>
+</li><li>
+<div>Moreover</div>
+</li><li>
+<div>In addition</div>
+</li><li>
+<div>Similarly</div>
+</li><li>
+<div>As well as this</div>
+</li><li>
+<div>Not only… but also…</div></li></ul>
+
+
+
+
+"
+ntroduction of Evidence	"<ul><li><div>For example, <em>“…”</em></div>
+</li><li>
+<div>For instance, <em>“…”</em></div>
+</li><li>
+<div>This is shown in the line <em>“…”</em></div>
+</li><li>
+<div>The text states, <em>“…”</em></div>
+</li><li>
+<div>As the writer says, <em>“…”</em></div>
+</li><li>
+<div>The writer illustrates this with <em>“…”</em></div>
+</li><li>
+<div>An example of this is <em>“…”</em></div></li><li><div>In the description, <em>“…”</em></div>
+</li><li>
+<div>In the opening/closing paragraph, <em>“…”</em></div>
+</li><li>
+<div>In this scene, <em>“…”</em></div>
+</li><li>
+<div>Here, the writer writes, <em>“…”</em></div>
+</li><li>
+<div>In the line <em>[line number]</em>, <em>“…”</em></div></li><li><div>When [character/event] happens, <em>“…”</em></div></li></ul>"
+"<strong>R –&nbsp;</strong><br>
+<strong>A –&nbsp;</strong><br>
+<strong>P –</strong><br>
+<strong>T –&nbsp;</strong>"	"<strong>R – Reader</strong> → What effect does it have on the reader?<br>
+<strong>A – Author</strong> → What is the writer trying to achieve?<br>
+<strong>P – Purpose</strong> → Why has the writer chosen this technique/word?<br>
+<strong>T – Technique</strong> → What specific method is being used (e.g., metaphor, emotive language)?"
+"<ul><li><strong>D –&nbsp;</strong></li><li>
+<div><strong>A –&nbsp;</strong></div>
+</li><li>
+<div><strong>F –&nbsp;</strong></div>
+</li><li>
+<div><strong>O –&nbsp;</strong></div>
+</li><li>
+<div><strong>R –&nbsp;</strong></div>
+</li><li>
+<div><strong>E –</strong></div>
+</li><li>
+<div><strong>S –&nbsp;</strong></div>
+</li><li><strong>T –&nbsp;</strong></li></ul>
+
+
+
+
+
+
+"	"<div><ol><li><strong>D – Direct Address</strong> (using <em>“you”</em> to involve the reader)</li><li><div><strong>A – Alliteration</strong> (repetition of the same sound, e.g., <em>“fierce and frightening”</em>)</div></li><li><div><strong>F – Facts</strong> (objective information, statistics, proven truth)</div></li><li><div><strong>O – Opinions</strong> (personal or expert viewpoints)</div></li><li><div><strong>R – Rhetorical Questions</strong> (questions asked for effect, not an answer)</div></li><li><div><strong>E – Emotive Language</strong> (words that stir emotions, e.g., <em>“devastating, heartbreaking”</em>)</div></li><li><div><strong>S – Statistics</strong> (numbers, percentages, data for authority)</div></li><li><div><strong>T – Triplets / Rule of Three</strong> (three ideas in a row, e.g., <em>“life, liberty, and happiness”</em>)</div></li></ol>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+"
+<strong>Parallelism</strong> →	<strong>Parallelism</strong> → same sentence structure repeated (<em>“She came, she saw, she conquered”</em>)
+<strong>Allusion</strong> →	<strong>Allusion</strong> → indirect reference to history, myth, literature (<em>“opening Pandora’s box”</em>)
+<strong>Foreshadowing</strong> →	<strong>Foreshadowing</strong> → hints at future events
+<strong>Anaphora</strong> →	<strong>Anaphora</strong> → repetition at the start of sentences (<em>“We will fight… We will rise… We will win”</em>)
+<strong>Epistrophe</strong> →&nbsp;	<strong>Epistrophe</strong> → repetition at the end (<em>“…of the people, by the people, for the people”</em>)
+<strong>Sibilance</strong> →	repetition of “s” sound (<em>“softly, silently, slithering”</em>)
+<strong>Colloquialism / Slang</strong> →	<strong>Colloquialism / Slang</strong> → casual speech (<em>“gonna, mate”</em>)
+<strong>Jargon</strong> →	<strong>Jargon</strong> → technical words linked to a field (<em>“photosynthesis, firewall”</em>)
+Accentuates	Highlights or draws attention to something
+Amplifies	Increases the power or emotional intensity
+Evokes	Brings a feeling, image, or memory vividly to mind
+Conveys	Expresses an idea or emotion clearly
+Symbolizes	Represents a deeper meaning or idea
+Imbues	Fills or permeates with a feeling or quality
+Illustrates	Clarifies or explains through vivid detail
+Portrays	Depicts something vividly
+Juxtaposes	Places contrasting ideas side by side
+Personifies	Gives human qualities to non-human objects
+Suggests	Hints at meaning indirectly
+Emphasizes	Gives special importance to something
+Reinforces	Strengthens or supports an idea
+Enhances	Improves or deepens the impact
+Infuses	Fills with emotion or energy
+Underscores	Stresses or highlights significance
+Connotes	Suggests additional implied meanings
+Embodies	Represents an idea in physical or emotional form
+Enriches	Adds depth or texture
+Depicts	Describes with vivid detail
+Mirrors	Reflects or parallels another idea
+Contrasts	Highlights difference or opposition
+What is a tricolon ?	A rhetorical device that uses three parallel words, phrases, or clauses to create emphasis and rhythm.
+What is an Idiom?	An <strong>idiom</strong> is a common <strong>expression or phrase</strong> whose <strong>meaning is different from the literal words</strong>.
+What does amplitude of wave decipt	Amplitude and Energy
+Frequecy denotes the&nbsp;	Pitch
+Gerund	A <strong>gerund</strong> is a <strong>verb form ending in –ing that functions as a noun</strong> in a sentence.

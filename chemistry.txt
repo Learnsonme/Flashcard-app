@@ -1,0 +1,5778 @@
+#separator:tab
+#html:true
+Lithium&nbsp;	<ul><li><div>Dip the loop of an unreactive&nbsp;metal wire such as&nbsp;<b>nichrome</b>&nbsp;or&nbsp;<b>platinum</b>&nbsp;in dilute acid</div></li><li><div>Hold it in the blue flame of a Bunsen burner until there is no colour change</div></li><li><div>Dip the loop into the solid sample / solution and place it in the edge of the&nbsp;<b>blue</b>&nbsp;Bunsen flame</div></li></ul>Red<br>
+Sodium	<ul><li><div>Dip the loop of an unreactive&nbsp;metal wire such as&nbsp;<b>nichrome</b>&nbsp;or&nbsp;<b>platinum</b>&nbsp;in dilute acid</div></li><li><div>Hold it in the blue flame of a Bunsen burner until there is no colour change</div></li><li><div>Dip the loop into the solid sample / solution and place it in the edge of the&nbsp;<b>blue</b>&nbsp;Bunsen flame</div></li></ul>Yellow<br>
+Pottasium	<ul><li><div>Dip the loop of an unreactive&nbsp;metal wire such as&nbsp;<b>nichrome</b>&nbsp;or&nbsp;<b>platinum</b>&nbsp;in dilute acid</div></li><li><div>Hold it in the blue flame of a Bunsen burner until there is no colour change</div></li><li><div>Dip the loop into the solid sample / solution and place it in the edge of the&nbsp;<b>blue</b>&nbsp;Bunsen flame</div></li></ul>Lilac<br>
+Calcium colour change during test	<ul><li><div>Dip the loop of an unreactive&nbsp;metal wire such as&nbsp;<b>nichrome</b>&nbsp;or&nbsp;<b>platinum</b>&nbsp;in dilute acid</div></li><li><div>Hold it in the blue flame of a Bunsen burner until there is no colour change</div></li><li><div>Dip the loop into the solid sample / solution and place it in the edge of the&nbsp;<b>blue</b>&nbsp;Bunsen flame</div></li></ul>Orange red<br>
+Copper , Cu 2+ flame test&nbsp;	<ul><li><div>Dip the loop of an unreactive&nbsp;metal wire such as&nbsp;<b>nichrome</b>&nbsp;or&nbsp;<b>platinum</b>&nbsp;in dilute acid</div></li><li><div>Hold it in the blue flame of a Bunsen burner until there is no colour change</div></li><li><div>Dip the loop into the solid sample / solution and place it in the edge of the&nbsp;<b>blue</b>&nbsp;Bunsen flame</div></li></ul>Blue green<br>
+Ammonia test	Red litimus paper turn blue
+Carbon dioxide gas	Bubble through limewater it turn cloudy co<sub>2</sub>&nbsp;present
+Test for Chlorine gas	Use blue litimus paper if present , it turn red then bleached white
+Test for hydrogen gas	Place burning plint, if present splint burn with a squeaky pop
+Test for oxygen	By placing a glowing splint in a test tube if it relights oxygen is present
+Fe<sup>2+</sup>test	<ul><li><div>Metal cations in aqueous solution can be identified by the&nbsp;<b>colour&nbsp;</b>of the precipitate formed when sodium hydroxide (NaOH) is added&nbsp;</div></li></ul>Pale green preciptate<br>
+Fe<sup>3+</sup>test	<ul><li><div>A metal hydroxide&nbsp;<b>precipitate&nbsp;</b>typically forms if the hydroxide is insoluble in water</div></li><li><div>If&nbsp;<b>no precipitate</b>&nbsp;forms, the hydroxide may be soluble or there may not be enough of the metal ion present</div></li></ul>Orange/Brown precipitate<br>
+Cu<sup>2+</sup>	<ul><li><div>Metal cations in aqueous solution can be identified by the&nbsp;<b>colour&nbsp;</b>of the precipitate formed when sodium hydroxide (NaOH) is added&nbsp;</div></li></ul>Light Blue precipitate<br>
+"Test for Ammonium ion,<span style=""font-size: 16.6667px;"">NH<sup>4+</sup>&nbsp;<br></span>"	Add NaOH to warm mixture<br>Observe Ammonia gas being released<br>Damp red litimus paper blue
+Test for Carbonate ions	Add dilute acid<br>Bubble gas through limewater, if cabonate ions present then limewater will turn milky
+Test for chloride	acidfy the sample with nitric acid<br>Add nitrate soluion,AgNO<sub>3<br></sub>A silver hallide precipitate forms if a hallide ion is present<br>white pecipitate forms
+Test for Bromide	<ul><li><div>Acidify the sample with nitric acid</div></li><li><div>Add&nbsp;<b>silver nitrate solution,</b>&nbsp;AgNO<sub>3</sub>,&nbsp;<b>&nbsp;</b></div></li><li><div>A silver halide&nbsp;<b>precipitate&nbsp;</b>forms if a halide ion is present</div></li><li><div>Cream precipitate forms</div></li></ul>
+Test for Iodide	<ul><li><div>Acidify the sample with nitric acid</div></li><li><div>Add&nbsp;<b>silver nitrate solution,</b>&nbsp;AgNO<sub>3</sub>,&nbsp;<b>&nbsp;</b></div></li><li><div>A silver halide&nbsp;<b>precipitate&nbsp;</b>forms if a halide ion is present</div><ul><li><div>The precipitate is indicated by the state symbol (s)</div></li><li><div>Yellow precpitate is formed</div></li></ul></li></ul>
+Test for sulfate ions	<ul><li><div>Acidify the sample with&nbsp;<b>dilute hydrochloric acid</b>&nbsp;</div></li><li><div>Add a few drops of<b>&nbsp;barium chloride solution</b></div></li><li><div>A&nbsp;<b>white</b>&nbsp;precipitate of barium sulfate is formed, if the sulfate ion is present</div></li></ul>
+Chemical test for water	Place Anhydrous copper(II) sulfate turns from white to blue when water is present.
+Physical test for water	A pure sample of water would boil at exactly 100 degrees
+Suggest how the melting point of a pure substance changes when an impurity is added.	The substance will melt over a range of temperatures
+Copper II sulfate solution is___ colour	Blue
+iii) An advantage of mixing solutions containing equal amounts, in moles, of silver nitrate and&nbsp;sodium chloride is:	Any one of the following:<br>• To ensure the silver nitrate and sodium chloride are fully reacted;<br>• To ensure the reactants are all reacted/nothing is left unreacted;&nbsp;<br>• So that neither reagent is in excess;&nbsp;<br>• To make sure the products only contained silver chloride and sodium nitrate;&nbsp;<br>To ensure the highest possible yield;<br>• To ensure that the sodium nitrate (crystals) are pure;<br>• If either chemical was in excess, then this would contaminate the sodium nitrate (crystals);
+Mass of 1 mole is also known as...	molar mass
+Avagadros constant is	6.02 x 10<sup>23</sup>per mole.
+Where is relative atomic mass located ?	at the bottom of element
+Relative formula mass M<sub>r</sub>	Total mass of a molecule.
+&nbsp;Moles=..	"<img alt=""The Mole | Edexcel GCSE Combined Science Revision Notes 2016"" src=""1.1.5-The-Moles-Mass-Formula-Triangle.png"">"
+1 tonne is...	1 x 10<sup>6</sup>g
+Why are cations positvely charged?	because they want to lose electrons<br>They have more proton than electrons
+The method which should be used to obtain lead from lead(II) oxide, PbO is:&nbsp;	<ul><li><div>Method 1 / heating the metal oxide/lead(II) oxide with carbon;&nbsp;[1 mark]&nbsp;</div></li><li><div>(because) lead is less reactive than iron (and iron is obtained from iron oxide by carbon extraction);&nbsp;[1 mark]&nbsp;</div></li><li><div>2PbO + C → 2Pb + CO<sub>2</sub>;&nbsp;[1 mark]&nbsp;</div></li></ul>
+A method that she could use to prepare a pure, dry sample of magnesium nitrate crystals from magnesium oxide is:	<div><b>Part 1</b>:<b>&nbsp;</b>making magnesium nitrate solution - a description linking any&nbsp;<b>three&nbsp;</b>of the following points</div><ul><li><div>Warm / heat the acid (in a beaker / flask);&nbsp;[1 mark]&nbsp;<i>Do not allow boil</i></div></li><li><div>Add magnesium oxide (to acid a little at a time) until in excess / no more dissolves;&nbsp;[1 mark]</div></li><li><div>Stir;&nbsp;[1 mark]&nbsp;<i>This mark is dependent on the use of acid and oxide</i></div></li><li><div>Filter to remove excess magnesium oxide / excess solid;&nbsp;[1 mark]</div></li></ul><div><b>Part 2</b>: using (magnesium nitrate) solution / filtrate - a description linking any&nbsp;<b>three&nbsp;</b>of the following points:</div><ul><li><div>Heat / boil (magnesium nitrate solution / filtrate);&nbsp;[1 mark]</div></li><li><div>Until crystals form in a cooled sample / on glass rod / to crystallisation point;&nbsp;[1 mark]</div></li><li><div>Leave the solution to cool / crystallise;&nbsp;[1 mark]</div></li><li><div>Filter /decant the solution (to remove crystals);&nbsp;[1 mark]</div></li><li><div>Suitable method to dry the crystals e.g. using filter paper / using paper towel / in warm oven / in a desiccator;&nbsp;[1 mark]&nbsp;<i>Do not allow hot oven or any method of direct heating e.g. Bunsen</i>&nbsp;<i>Allow leave to dry but not just dry the crystals</i></div></li></ul>
+Combustion reactions involve a chemical change in which oxygen reacts with elements or<br>compounds to produce oxides.<br>Which is the correct statement about combustion?<br>A. Combustion reactions are also reduction reactions<br>B. During the combustion of sulfur, a blue flame is observed and a colourless, poisonous gas is<br>produced<br>C. All combustion reactions are endothermic<br>D. The balanced symbol equation for the combustion of hydrogen is: H2 + O2→H2O2]	C
+Why is Diamond good in cutting tools	"<ul style=""box-sizing: border-box; padding-left: 2rem; margin-top: 0px; margin-bottom: 1rem; margin-block-end: 1rem; background-color: rgb(18, 18, 18);""><li style=""box-sizing: border-box;""><p style=""box-sizing: border-box; margin-block-end: 0px;"">Each (carbon) atom is (covalently) bonded to four other (carbon) atoms<br style=""box-sizing: border-box;""><span style=""box-sizing: border-box; font-weight: bolder;"">OR</span><br style=""box-sizing: border-box;""><span style=""box-sizing: border-box; font-weight: bolder;""></span>Each carbon has four bonds;<span data-type=""examMark"" style=""box-sizing: border-box; --emphasis-color: #6130b0; --emphasis-color-dark: #d5cbff;"">&nbsp;[1 mark]</span></p></li><li style=""box-sizing: border-box;""><p style=""box-sizing: border-box; margin-block-end: 0px;"">In a (giant) tetrahedral lattice / network / structure;&nbsp;<span data-type=""examMark"" style=""box-sizing: border-box; --emphasis-color: #6130b0; --emphasis-color-dark: #d5cbff;"">[1 mark]</span></p></li><li style=""box-sizing: border-box;""><p style=""box-sizing: border-box; margin-block-end: 0px;"">The (covalent) bonds are (very) strong<br style=""box-sizing: border-box;""><span style=""box-sizing: border-box; font-weight: bolder;"">OR</span><br style=""box-sizing: border-box;""><span style=""box-sizing: border-box; font-weight: bolder;""></span>There are many bonds;&nbsp;<span data-type=""examMark"" style=""box-sizing: border-box; --emphasis-color: #6130b0; --emphasis-color-dark: #d5cbff;"">[1 mark]</span></p></li><li style=""box-sizing: border-box;""><p style=""box-sizing: border-box; margin-block-end: 0px;"">Therefore diamond is (very) hard / stong;&nbsp;<span data-type=""examMark"" style=""box-sizing: border-box; --emphasis-color: #6130b0; --emphasis-color-dark: #d5cbff;"">[1 mark]</span>&nbsp;<i style=""box-sizing: border-box;"">If any mention of intermolecular forces scores a maximum of 2 marks</i>&nbsp;<i style=""box-sizing: border-box;"">If any mention of ions, only that final mark can be awarded</i></p></li></ul>"
+Why is graphite suitable for pencil	<div>For graphite, any&nbsp;<b>three</b>&nbsp;from:</div><ul><li><div>Each (carbon) atom is (covalently) bonded to three other (carbon) atoms;&nbsp;[1 mark]</div></li><li><div>(The structure is) in layers / sheets;&nbsp;[1 mark]</div></li><li><div>With weak forces (between layers);&nbsp;[1 mark]</div></li><li><div>(The layers can) slide over each other / rub off;&nbsp;[1 mark]</div></li><li><div>This makes graphite soft / slippery;&nbsp;[1 mark]&nbsp;<i>If any mention of intermolecular forces scores a maximum of 2 marks</i>&nbsp;<i>If any mention of ions, only that final mark can be awarded</i></div></li></ul>
+Describe stucture and onding of sodium chloride	<div>The structure and bonding in sodium chloride is:</div><ul><li><div>(Sodium chloride has a) lattice / giant structure ;&nbsp;[1 mark]</div></li><li><div>It contains ions&nbsp;<b>OR</b>&nbsp;Ionic bonding;&nbsp;[1 mark]</div></li><li><div>Na<sup>+</sup>&nbsp;<b>AND&nbsp;</b>C<i>l</i><sup>-</sup>;&nbsp;[1 mark]</div></li><li><div>There is an electrostatic attraction (between the ions);&nbsp;[1 mark]</div></li></ul>
+<div>During the electrolysis of molten sodium chloride</div>	<ul><li><div>Sodium&nbsp;<u>ions</u>&nbsp;/ Na<sup>+</sup>&nbsp;are attracted to the cathode / negative electrode&nbsp;<b>AND&nbsp;</b>Chloride&nbsp;<u>ions</u>&nbsp;/ Cl<sup>–</sup>&nbsp;are attracted to the anode / positive electrode;&nbsp;[1 mark]</div></li><li><div>Sodium ions / Na<sup>+</sup>&nbsp;loses one electron&nbsp;&nbsp;<b>AND&nbsp;</b>Sodium ions / Na<sup>+</sup>&nbsp;are reduced;&nbsp;[1 mark]</div></li><li><div>Chloride ions /&nbsp;Cl<sup>–</sup>&nbsp;gains one electron&nbsp;&nbsp;<b>AND&nbsp;</b>Chloride ions / Cl<sup>–</sup>&nbsp;are oxidised;&nbsp;[1 mark]</div></li><li><div>Na<sup>+</sup>&nbsp;→ e<sup>–</sup>&nbsp;+ Na&nbsp;<b>AND&nbsp;</b>2Cl+ 2e<sup>–</sup>&nbsp;→ Cl<sub>2</sub>–;&nbsp;[1 mark]</div></li></ul>
+The different products from the electrolysis of aqueous sodium chloride are:	<ul><li><div>Hydrogen is produced instead of sodium&nbsp;<b>AND</b>&nbsp;(Because,) sodium is more reactive than hydrogen;&nbsp;[1 mark]</div></li><li><div>Sodium hydroxide is produced&nbsp;<b>AND&nbsp;</b>From the sodium ion / Na<sup>+</sup>&nbsp;and the hydroxide ion / OH<sup>–</sup>;&nbsp;[1 mark]</div></li></ul>
+Oxygen can be produced by the electrolysis of seawater by	<ul><li><div>Removing the salt / purifying the seawater;&nbsp;[1 mark]</div></li><li><div>Electrolysis of pure water produces hydrogen and oxygen;&nbsp;[1 mark]</div></li></ul>
+What are the stationary and mobile phases of paper chromatogram	Stationary: chromatography paper<br>Mobile: Water
+Most reacive to least reactive metal arranged in order	Pottasium<br>Sodium<br>Lithium<br>Calcium<br>Magnesium<br>Aluminium<br>Carbon<br>Zinc<br>Iron<br>Hydrogen<br>Copper&nbsp;<br>Silver<br>Gold
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""38b92d627ee3443dae71e0f785e20ca6-oa-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpc1g7d5eh.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""38b92d627ee3443dae71e0f785e20ca6-oa-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpc1g7d5eh.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg""></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-1-A.svg""></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg""></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg""></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg""></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-5-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-5-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-6-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-6-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-7-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-7-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-8-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-8-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-9-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-9-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-10-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-10-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-11-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-11-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-12-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c7c2977aa0b24f7f86f426aa13721f2a-ao-12-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp4a0gy12n.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-5-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-5-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-6-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-6-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-7-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-7-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-8-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-8-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-9-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-9-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-10-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e2f05c4730d040c9a6cd64387ffd051b-ao-10-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpsfk_w7rz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""50b6107f085c4c0880b77829d8756bff-oa-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpe75f78ri.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""50b6107f085c4c0880b77829d8756bff-oa-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpe75f78ri.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""50b6107f085c4c0880b77829d8756bff-oa-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpe75f78ri.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""50b6107f085c4c0880b77829d8756bff-oa-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpe75f78ri.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""50b6107f085c4c0880b77829d8756bff-oa-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpe75f78ri.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""50b6107f085c4c0880b77829d8756bff-oa-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpe75f78ri.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""9d14fc24b802493d9070f2ba2c4583c2-oa-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpa005b7_1.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""9d14fc24b802493d9070f2ba2c4583c2-oa-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpa005b7_1.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""9d14fc24b802493d9070f2ba2c4583c2-oa-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpa005b7_1.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""9d14fc24b802493d9070f2ba2c4583c2-oa-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpa005b7_1.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""9d14fc24b802493d9070f2ba2c4583c2-oa-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpa005b7_1.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""9d14fc24b802493d9070f2ba2c4583c2-oa-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpa005b7_1.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+Ag&nbsp;	+
+Cu	2+
+Fe	2+<br>3+
+Pb	2+
+Zn	2+
+OH	-
+NH<sub>4</sub>	+
+CO<sub>3</sub>	2-
+NO<sub>3</sub>	-
+SO<sub>4</sub>	2-
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""8dd784fd96004c4eaa49f1adc87c6100-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpm35zxnnv.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""8dd784fd96004c4eaa49f1adc87c6100-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpm35zxnnv.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""8dd784fd96004c4eaa49f1adc87c6100-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpm35zxnnv.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""8dd784fd96004c4eaa49f1adc87c6100-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpm35zxnnv.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""8dd784fd96004c4eaa49f1adc87c6100-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpm35zxnnv.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""8dd784fd96004c4eaa49f1adc87c6100-ao-3-A.svg""></div>
+  <div id=""io-original""><img src=""tmpm35zxnnv.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""8dd784fd96004c4eaa49f1adc87c6100-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpm35zxnnv.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""8dd784fd96004c4eaa49f1adc87c6100-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpm35zxnnv.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f90322949f6f46ff9bd5c9d05895aa3f-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp942_c0e2.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f90322949f6f46ff9bd5c9d05895aa3f-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp942_c0e2.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f90322949f6f46ff9bd5c9d05895aa3f-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp942_c0e2.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f90322949f6f46ff9bd5c9d05895aa3f-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp942_c0e2.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f90322949f6f46ff9bd5c9d05895aa3f-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp942_c0e2.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f90322949f6f46ff9bd5c9d05895aa3f-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp942_c0e2.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e583e81262c2404ca3b2ea40a702b16e-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmptti0yk4r.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e583e81262c2404ca3b2ea40a702b16e-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmptti0yk4r.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e583e81262c2404ca3b2ea40a702b16e-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmptti0yk4r.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e583e81262c2404ca3b2ea40a702b16e-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmptti0yk4r.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e583e81262c2404ca3b2ea40a702b16e-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmptti0yk4r.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e583e81262c2404ca3b2ea40a702b16e-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmptti0yk4r.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f69b7438007e4e6c8c678e05fe397c20-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq7ghep1p.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f69b7438007e4e6c8c678e05fe397c20-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq7ghep1p.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f69b7438007e4e6c8c678e05fe397c20-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq7ghep1p.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f69b7438007e4e6c8c678e05fe397c20-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq7ghep1p.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f69b7438007e4e6c8c678e05fe397c20-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq7ghep1p.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f69b7438007e4e6c8c678e05fe397c20-ao-3-A.svg""></div>
+  <div id=""io-original""><img src=""tmpq7ghep1p.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+0-3 ph	Stronglly acidic
+4-6	Weakly acidic
+7	Neutral
+8-10	weakly alkaline
+11-14	Strongly alkaline
+All nitrates are nonsoluble or soluble	Soluble
+Sodium, Pottasium and ammonium compounda are	soluble
+Common chlorides are soluble, except	Silver and lead 11
+Commn sulfate is soluble , except	soulble sidium pottasium and ammonium
+Common hydroxides are , except	insoluble expect od sodium pottadium and calcium
+Metal + Oxygen -	Metal Oxide
+Acid + Base -	Salt + water
+Carbonates+acid-	Salt+Carbon dioxide+ Water
+What is the chemical equation for anaerobic respiration in plants and fungi&nbsp;	Glucose ~ alcohol + carbon dioxide&nbsp;
+Hydrogen carbonate indicator colours in:<br>Normal CO<sub>2<br></sub>Increased CO<sub>2</sub><br>Decreased CO<sub>2</sub>	Normal CO<sub>2</sub>: Orange<br>Increased CO<sub>2</sub>; Yellow<br>Decreased CO<sub>2</sub>: Purple
+Metal+ Acid=	Salt + Hydrogen
+Metal + Oxygen =	Metal Oxide
+Metal oxide + acid =	Salt + water
+Metal oxide + Water =	Metal hydroxide
+Metal hydroxide + acid =&nbsp;	salt + water
+Metal Carbonate + acid =	Salt + Carbon dioxide + Water
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-1-A.svg""></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-2-A.svg""></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-5-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg""></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-5-A.svg""></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg""></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-6-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""743c5ca26d544019922b8eec7a0eb67f-ao-6-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpq75l23ht.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+law of conservation of mass	The law of conservation of mass states that mass can neither be created nor destroyed in a chemical reaction. The total mass of the reactants is always equal to the total mass of the products.
+What is an alloy ?	• A mixture of elements in which at least one is a metal; [1 mark]<br>&nbsp;• Not chemically combined; [1 mark]
+why is the aluminium alloy is stronger than pure aluminium ?	• Alloy contains different sized atoms; [1 mark] <br>• Prevent layers from sliding over one another; [1 mark]
+Why is Silver found as a uncombined metal ?	Because it is th least of reactive
+How do you determine the place of a metal in a reactivity series using sulfate solutions ?	Place separate pieces of each metal into solutions of each of salt (in spotting tray / container); [1 mark] <br><br>Observe changes in appearance/colour of metal/solution; [ 1 mark]<br><br>The more reactive metal shows the greater number of reactions; [1 mark]
+Aluminium cannot be extracted from its ore by heating with carbon but can be extracted by electrolysis because&nbsp;	Any two from:<br>• Aluminium is more reactive than carbon (so electrolysis is required); [1 mark]<br><br>• Carbon cannot remove the oxygen/there is no reaction between carbon and aluminium oxide/carbon cannot displace aluminium; [1 mark]<br><br>• Electrolysis can be used to reduce aluminium ions/electrolysis is a more powerful method of reduction; [1 mark]
+Pure Titanium chloride can be sperated by&nbsp;	Simple Distillation
+How to seprate from a solid Magnesium,Titanium and titanium chloride seprate titanium ?	Pair 1<br>• Add dilute hydrochloric acid (to solid mixture sample to react with the magnesium to form<br>magnesium chloride solution); [1 mark]<br>• Filter the mixture (to remove titanium)/filter off the titanium; [1 mark]<br>Pair 2<br>• Filter the mixture (to remove titanium)/filter off the titanium; [1 mark]<br>Wash the titanium; [1 mark]
+Chemical name for rust	(Hydrated) iron(III) oxide
+<h3>Barrier Methods</h3>	by coating iron with barriers that prevent the iron from coming into contact with water and oxygen
+<h3>Sacrificial Protection</h3>	<ul><li><div>The more reactive metal will oxidise and therefore corrode first, protecting the less reactive metal from corrosion</div></li></ul>
+<h3>Galvanising</h3>	<ul><li><b>Galvanising</b>&nbsp;is a process where the iron to be protected is coated with a layer of zinc</li><li><div>ZnCO<sub>3</sub>&nbsp;is formed when zinc reacts with oxygen and carbon dioxide in the air and protects the iron by the barrier method</div></li></ul><br>
+"<img src=""paste-57d9d6fd4462e03c45f723d2d7f9745d30fce845.jpg"">&nbsp;<br>What observation can be seen ?"	"<img src=""paste-cbf5befddc1263af1bcfa3a25497aebdfd2155ec.jpg"" width=""694"">"
+"<img src=""paste-a97ed1a7269b7491b8f16aa2509c15e43a60f185.jpg"">"	"<img src=""paste-c66a41c788f21b440b0cc12fb577744aea03eed1.jpg"">"
+"<img src=""paste-580b77aeed5a10ab7237e7961f62d631a46f3f1c.jpg"">"	"<img src=""paste-790e09a8f6e82015c09449babb0ed1fc7e50294e.jpg"">"
+"<span style=""font-weight: 600;"">Do metals react more violently with water or acid?</span>"	Acid
+1 cm3 is ---dm3?	1 cm³ = 0.001 dm³
+The piece of apparatus that would be most suitable for measuring the 25.0 cm<sup>3</sup>&nbsp;of sodium hydroxide solution for titration is&nbsp;	pipette
+Chemiccal name for rust	iron(111)oxide
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-5-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-5-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-6-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c8b74349f51c4fb4a7aac80338a1bb1c-ao-6-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpzxvx8j_x.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1c613c806e024bcf8b96a2422a3ba830-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpt67nn_ie.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1c613c806e024bcf8b96a2422a3ba830-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpt67nn_ie.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1c613c806e024bcf8b96a2422a3ba830-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpt67nn_ie.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1c613c806e024bcf8b96a2422a3ba830-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpt67nn_ie.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1c613c806e024bcf8b96a2422a3ba830-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpt67nn_ie.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1c613c806e024bcf8b96a2422a3ba830-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpt67nn_ie.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1c613c806e024bcf8b96a2422a3ba830-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpt67nn_ie.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1c613c806e024bcf8b96a2422a3ba830-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpt67nn_ie.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05b68428e8734607aac0ea9608f35617-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpkxrdwrqi.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05b68428e8734607aac0ea9608f35617-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpkxrdwrqi.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05b68428e8734607aac0ea9608f35617-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpkxrdwrqi.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05b68428e8734607aac0ea9608f35617-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpkxrdwrqi.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05b68428e8734607aac0ea9608f35617-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpkxrdwrqi.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05b68428e8734607aac0ea9608f35617-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpkxrdwrqi.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""3d1323da60534f088acf280dba523033-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp1k444b93.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""3d1323da60534f088acf280dba523033-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp1k444b93.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""3d1323da60534f088acf280dba523033-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp1k444b93.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""3d1323da60534f088acf280dba523033-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp1k444b93.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+Arrhenius theory	acid produces H<sup>+</sup>ions<br>alkali produces OH<sup>-</sup>ions
+A acid is a&nbsp;	A acid is a <b>proton donor</b>.
+A base is a&nbsp;	A base is a <b>Proton acceptor</b>
+What makes a Base, a Base ?\	<div><ol><li>Water soluble Alkali</li><li>pH above 7</li><li><div>Bases are usually&nbsp;<b>oxides</b>,&nbsp;<b>hydroxides&nbsp;</b>or&nbsp;<b>carbonates</b>&nbsp;of metal</div></li></ol></div>
+Chemical formula for&nbsp;<b>Ferrous</b>	Fe²⁺ (Iron (II))
+Chemical formula for&nbsp;Ferric	Fe³⁺ (Iron (III))
+"<img alt=""250ml Dropping Funnel - Borosilicate Glass - 19/26 Socket Size w ..."" src=""beda1753-cdde-4eff-9c31-e3c333f72027_1.634195550d0a4667ff7829d63251a077.jpeg"">"	Droppin funnel
+"<img alt=""Flat Bottom Flask"" src=""OIP.TPM_Y-8YL4N6DAYfNcra_AHaHa"">"	Flat Bottom flask
+"<img alt=""Petri Dish"" src=""71PT9Zkg4eL.jpg"">"	Petri Dish
+Enthalphy	Change in heat between reactants and products.
+Test for Ammonium	Add sodium hydroxide , to ammonium<br>observe ammonia gas leaving<br>If red litmus turns blue<b> Ammonium is present</b>
+why does exothermic reaction give out energy.	"more energy is given out when 
+bonds are made than is taken in 
+when bonds are broken"
+Why is a polystyrene cup better than flass beaker for displacment reaction ?	Polystyrene is an insulator<br>Reduce heat loss<br>Temprature rises
+Why burette better than pipette	More precise reading<br>Avoid reflling
+Explain why student should mixture thoroughly ?	• To mix (the two solutions more thoroughly); [1 mark]<br>• (So that) more reactant particles come into contact with each other; [1 mark]<br>• So that the heat energy is given out more quickly; [1 mark]<br>• So that the mixture is the same temperature throughout; [1 mark]
+What is an alkali	Its is a soluble base that dissolves to ph greater than 7
+What is a base ?	It can neutralize the acid
+What is titration used for&nbsp;	finding unkown concentration of Acid and Alkali
+Preparing insoluble salt is also known as&nbsp;	Precipitation
+Why cannot hcl be used to acidfy silver nitrate solution&nbsp;	contains chloride ions , it will produce a white precipitate
+Appratus to mesuare base in titration	pipette
+&nbsp;factors influence the rate of reaction	<ul><li><div>Increasing&nbsp;<b>concentration</b></div></li><li><div>Increasing&nbsp;<b>temperature</b></div></li><li><div>Increase the&nbsp;<b>surface</b>&nbsp;<b>area&nbsp;</b>of a solid reactant</div></li><li><div>Use of a&nbsp;<b>catalyst</b></div></li></ul>
+"Why is there a anomalous result ?<img src=""paste-c4a4cebbfb80e5edfb2f38fe5500c8bcff0f96f9.jpg"">"	More concentration of HCl<br>More Marble chips used
+How does the rate of reacttion increase	More successful collisions per second
+<h3>What is an element?</h3>	<ul><li><div>A substance made of atoms that all contain the&nbsp;<b>same number of protons&nbsp;</b>and cannot be split into anything simpler</div></li></ul>
+<h3>What is a compound?</h3>	<ul><li><div>A pure substance made up of two or more elements&nbsp;<b>chemically combined</b></div></li></ul>
+<h3>What is a mixture?</h3>	<ul><li><div>A combination of two or more substances (elements and/or compounds) that are&nbsp;<b>not&nbsp;</b>chemically combined</div></li></ul>
+impure substances have_____melting points and<b>____</b>boiling points than the pure substance.	impure substances have<b>&nbsp;lower</b>&nbsp;melting points and<b>&nbsp;higher</b>&nbsp;boiling points than the pure substance&nbsp;<br><br>
+"<img src=""paste-61ce9061c6ef9fe502940df4ab3b0e6a39b811f5.jpg"">"	Material P: Iron ore<br>Product Q: Calcium Silicate
+Which catalyst is used in the Haber Process (to make ammonia)?	Iron (Fe) – converts nitrogen and hydrogen into ammonia (450°C, 200 atm)
+What are the conditions used in the Haber Process?	Iron catalyst, 450°C, 200 atm
+Which catalyst is used in the Contact Process (to make sulfuric acid)?	Vanadium(V) oxide (V₂O₅)
+What are the conditions used in the Contact Process?	Vanadium(V) oxide catalyst, 450°C, 2 atm
+Which catalyst is used in the Ostwald Process (to make nitric acid)?	Platinum or rhodium
+What are the conditions used in the Ostwald Process?	Platinum/rhodium catalyst, 900°C, 4 atm
+Which catalyst is used in the catalytic cracking of hydrocarbons?	Alumina (Al₂O₃) or Silica (SiO₂)
+What are the conditions for catalytic cracking?	600–700°C
+Which catalyst is used in hydrogenation of vegetable oils (making margarine)?	Nickel (Ni)
+What are the conditions for hydrogenation of oils?	About 150°C
+Which catalyst decomposes hydrogen peroxide (H₂O₂ → H₂O + O₂)?	Manganese(IV) oxide (MnO₂)
+What is the purpose of MnO₂ in hydrogen peroxide decomposition?	It speeds up the breakdown of hydrogen peroxide into water and oxygen
+Which catalyst is used in fermentation of glucose?	Enzyme (zymase) or yeast
+What is produced in fermentation of glucose?	Ethanol and carbon dioxide
+Which catalysts are used in a car’s catalytic converter?	Platinum, palladium, and rhodium
+What is the purpose of the catalytic converter catalysts?	Convert harmful gases (CO, NOₓ) into harmless ones (CO₂, N₂)
+Which industrial process uses an iron catalyst?	Haber process (ammonia production)
+Which industrial process uses a vanadium(V) oxide catalyst?	Contact process (sulfuric acid production)
+Which industrial process uses platinum/rhodium catalyst?	Ostwald process (nitric acid production)
+Which process uses a nickel catalyst?	Hydrogenation of unsaturated oils
+Which process uses alumina or silica as catalyst?	Catalytic cracking of hydrocarbons
+Which process uses manganese(IV) oxide as catalyst?	Decomposition of hydrogen peroxide
+Which process uses yeast as a catalyst?	Fermentation of glucose
+Which process uses platinum, palladium, and rhodium as catalysts?	Catalytic converter in cars
+What is the Haber Process used to make?	Ammonia (NH₃)
+What are the raw materials for the Haber Process?	Nitrogen (from air) and hydrogen (from natural gas)
+What is the equation for the Haber Process?	N₂ + 3H₂ ⇌ 2NH₃
+What is the catalyst used in the Haber Process?	Iron (Fe)
+What are the conditions for the Haber Process?	450°C, 200 atm
+Is the Haber Process reversible or irreversible?	Reversible
+How are unreacted gases separated in the Haber Process?	The mixture is cooled; ammonia liquefies and is removed; unreacted N₂ and H₂ are recycled.
+What is ammonia used for?	Fertilisers such as ammonium nitrate and ammonium sulfate.
+What is the Contact Process used to make?	Sulfuric acid (H₂SO₄)
+What is the catalyst used in the Contact Process?	Vanadium(V) oxide (V₂O₅)
+What are the main conditions for the Contact Process?	450°C, 2 atm
+Is the Contact Process reversible or irreversible?	Reversible
+What is the key reversible step in the Contact Process?	2SO₂ + O₂ ⇌ 2SO₃
+Why is the temperature in the Contact Process not too high?	Because high temperature decreases yield (forward reaction is exothermic).
+What is sulfuric acid used for?	Fertilisers, detergents, paints, explosives.
+What is the Ostwald Process used to make?	Nitric acid (HNO₃)
+What is the catalyst used in the Ostwald Process?	Platinum or Rhodium
+What are the conditions for the Ostwald Process?	900°C, 4 atm
+What is the starting material in the Ostwald Process?	Ammonia (NH₃)
+What is nitric acid used for?	Fertilisers and explosives.
+What is catalytic cracking used for?	Breaking long-chain hydrocarbons into shorter alkanes and alkenes.
+What are the catalysts used in catalytic cracking?	Alumina (Al₂O₃) or Silica (SiO₂)
+What are the products of cracking?	Shorter alkanes and alkenes (used for fuels and polymers).
+What is hydrogenation of oils used for?	Converting unsaturated vegetable oils into margarine.
+What is the catalyst used in hydrogenation?	Nickel (Ni)
+Why is hydrogenation done?	To make oils more solid and spreadable by saturating C=C bonds.
+What reaction does manganese(IV) oxide catalyse?	Decomposition of hydrogen peroxide (2H₂O₂ → 2H₂O + O₂)
+What is the catalyst for hydrogen peroxide decomposition?	Manganese(IV) oxide (MnO₂)
+What are the products of hydrogen peroxide decomposition?	Water and oxygen.
+Why is MnO₂ used as a catalyst?	It speeds up the decomposition without being used up.
+What is fermentation used for?	Producing ethanol (alcohol) from glucose.
+What is the catalyst in fermentation?	Enzyme (zymase) from yeast.
+What are the conditions for fermentation?	30–40°C, anaerobic conditions.
+What is the equation for fermentation?	C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂
+Why must fermentation be anaerobic?	Because oxygen would oxidise ethanol to ethanoic acid.
+What is a catalytic converter used for?	Reducing pollution in car exhaust gases.
+What are the catalysts in a catalytic converter?	Platinum, Palladium, and Rhodium.
+What do catalytic converters do to carbon monoxide?	Convert CO → CO₂
+What do catalytic converters do to nitrogen oxides (NOₓ)?	Convert NOₓ → N₂
+At what temperature do catalytic converters operate?	Around 200–600°C (hot exhaust gases).
+Which process uses an iron catalyst?	Haber Process
+Which process uses vanadium(V) oxide as a catalyst?	Contact Process
+Which process uses platinum/rhodium as a catalyst?	Ostwald Process
+Which process uses alumina or silica as a catalyst?	Catalytic Cracking
+Which process uses nickel as a catalyst?	Hydrogenation of oils
+Which process uses manganese(IV) oxide as a catalyst?	Decomposition of hydrogen peroxide
+Which process uses yeast (zymase enzyme) as a catalyst?	Fermentation
+<b>Isotopes</b> defenition	Isotopes are atoms of the same element that have the same number of protons but different numbers of neutrons, giving them different mass numbers.
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-5-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-5-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-6-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""110578d57cf54d219a23eceb9080ca00-ao-6-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpyia7cmne.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+Isomerism	Compounds&nbsp; with same molecular formuula but Different strutures
+Define thermal decomposition	Breaking compound by heating&nbsp;
+Define the term <b>Structural Isomerism</b>	"The existence of molecules with the same molecular 
+formula but different structural formulae."
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-5-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-5-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-6-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""ff4a20aefd88444681ede792f9dfafac-ao-6-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp_cvayslw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+Define Polymer	A <strong>polymer</strong> is a <strong>large molecule made by joining many small repeating units (monomers) together</strong>
+Addition is only in __ bond	C=C
+Substitution condition	UV light
+Describe function of semi lunar values	Prevent back flow of blood&nbsp;<br>from arteries into ventricles
+Ethene is formed into ethanol&nbsp;<br>this trpe of reaction is called	<b>A </b>dehydration
+Why does cracking produce another molecules than desired one ?	"Cracking produces 2 or more products 
+OR<br>&nbsp;other products are formed 
+OR <br>&nbsp;identified possible product 
+OR <br>&nbsp;not all decane decomposed 
+OR <br>&nbsp;water vapour present (not just water)"
+Give two advantages of making ethanol from ethene , rather fermentation	"<ul><li>continuous process</li><li>&nbsp;pure(r) product</li><li>&nbsp;fast(er) process</li><li>&nbsp;takes place on large(r) scale </li><li>&nbsp;high(er) percentage yield
+</li><li>&nbsp;100% atom economy</li></ul>"
+suggest ttwo reasons why ethanol id someimes made by fermntation	"<ul><li>sugar is a renewable resource / uses a 
+renewable resource</li><li>&nbsp;country has suitable climate/ enough land to 
+grow sugar cane / plentiful supply of sugar (cane)&nbsp;</li><li>&nbsp;country has no / little crude oil </li><li>&nbsp; (ethanol produced) suitable for making alcoholic 
+drinks /vinegar </li><li>&nbsp; takes place at lower temperature / uses less 
+   energy</li></ul>"
+Additon Monomer is ____ bond	C=C&nbsp;
+Condensation polymer	NO, usually saturated
+Define Biodegrade	The breakdown of a poleymer by bacteria
+Why cant addition poleymer be biodegradable ?	inert / unreactive
+Define the term Isomers	Same molecular formula<br>different structural formula
+What is done to crude oil beforing passing ith through fractional column	The crude oil is <b>heated </b>up&nbsp;<br>and <b>vaporized</b>
+Why does chlorine have the highest boiling point of the gases in the table<br>A chlorine has the strongest covalent bonds between its atoms<br>B chlorine has the strongest covalent bonds between its molecules<br>&nbsp;C chlorine has the strongest ionic bonds between its atoms<br>D chlorine has the strongest forces of attraction between its molecules	D chlorine has the strongest forces of attraction between its molecules
+Unit for rate of reaction&nbsp;	cm<sup>3</sup>/s
+Describe process of crude oil is seperated&nbsp;	"M1 crude oil / it is heated <br>&nbsp;M2 the vapours / gases rise up the column <br>&nbsp;M3 the column is hotter at the bottom than the top 
+OWTTE <br>&nbsp;M4 the vapours condense at their boiling points"
+Why is a reaction exothermc ?	"M1 more energy / heat was given out /released when 
+the bonds (in the products) were formed <br>&nbsp;M2 than was taken in / needed to break the bonds (in 
+the reactants)"
+Ionic bonds are held by&nbsp;	Strong electrostatic force of attraction
+Define allotropes	Different moleular or atomic arrangment of the same element in the same physical state.
+State what is meant by <b>exothermic</b>	"heat/thermal energy is given out/released (to the 
+surroundings)"
+The chromatography paper is placed in a solvent.Explain why the sponts on the baseline are placed above the level of the solvent	"M1 They will not dissolve/diffuse into the solvent (at 
+the bottom of beaker) OWTTE <br>&nbsp;M2 so that the dyes can travel up the paper"
+Give me percentage of nitroen in the atmosphere&nbsp;	80%
+Formula for Nitrogen dioxide	NO<sub>2</sub>
+Equation for the formation of Ntiric acid	4NO<sub>2</sub>+2H<sub>2</sub>O+O<sub>2</sub>-- 4HNO<sub>3</sub>
+Cation	are postively charged
+Anions&nbsp;	are positvely charged
+Define <b>Corrision</b>	Corrosion is the process by which metals are slowly broken down by reacting with substances in their environment
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1e368be89cb84bbc8fbd2ce8a03a7284-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpvjc6bkdo.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1e368be89cb84bbc8fbd2ce8a03a7284-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpvjc6bkdo.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1e368be89cb84bbc8fbd2ce8a03a7284-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpvjc6bkdo.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1e368be89cb84bbc8fbd2ce8a03a7284-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpvjc6bkdo.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1e368be89cb84bbc8fbd2ce8a03a7284-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpvjc6bkdo.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""1e368be89cb84bbc8fbd2ce8a03a7284-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpvjc6bkdo.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+Rate of reaction&nbsp;	"<img src=""paste-9acfa3e1600d4bcb71caac4f661bec0bbbaec7a2.jpg"">"
+Describe how crude oil is sperated into fractions by fractional distillaion	"M1 crude oil is heated / vapourised <br>&nbsp;M2 the vapour enters the lower part / bottom of the 
+column <br>&nbsp;M3 there is a temperature gradient in the column<br>&nbsp;M4 the vapours rise up the column until they 
+condense <br>&nbsp;M5 at a height where the boiling point of the vapour 
+is lower than the temperature in the column"
+attraction between the shared pair of electrons	(attraction between) a shared pair of electrons<br>and nuclei
+"<img src=""paste-207aaae0bad552a4623f1181e898d89841b84ce5.jpg"">State A and F"	A-Refinery gas<br>F- Bitumen
+The electrolyte is at a temperature of 400<sup>O</sup>C<br>Explain a suitable material for the electrode	"M1 graphite <br>&nbsp;M2 resistance to high temperature /has a high 
+melting point"
+What is meant by the term fuel	M1 (a substance/a fuel that) when burned<br>&nbsp;M2 releases heat (energy) / thermal energy
+Formula for soubitlity	"&lt;div style=""font-size: 18px;""&gt;<br>&nbsp; Solubility =<br>&nbsp; &lt;span style=""display: inline-block; text-align: center;""&gt;<br>&nbsp;&nbsp;&nbsp; &lt;span style=""border-bottom: 2px solid black; display: block; padding: 0 6px;""&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; mass of solute<br>&nbsp;&nbsp;&nbsp; &lt;/span&gt;<br>&nbsp;&nbsp;&nbsp; &lt;span style=""display: block; padding: 0 6px;""&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; mass of solvent<br>&nbsp;&nbsp;&nbsp; &lt;/span&gt;<br>&nbsp; &lt;/span&gt;<br>&nbsp; × 100<br>&lt;/div&gt;"
+The term intermolecular forces of attraction can be used to represent all _____________.	The term intermolecular forces of attraction can be used to represent all forces between molecule
+State why the empirical formula of all alkenes in this homologous series is CH2	"There are twice as many hydrogen atoms as carbon 
+atoms (in every alkene) OWTTE"
+State what is meant by the term ionic bonding.	"M1 electrostatic attraction 
+ 
+M2 between oppositely charged ions"
+Precipitate symbol	s
+"Give a reason why the mixture of sulfur and zinc needs heating before a 
+reaction&nbsp;occurs."	the reaction has a high activation energy
+Explain why fermentation needs to be done in the absence of&nbsp;air.	"M1 oxygen in the air would react with ethanol  
+ 
+ 
+M2 to form ethanoic acid  
+ 
+OR  
+ 
+M1 ethanol would not be formed  
+ 
+M2 CO2 and H2O would form"
+"Describe the method the student should use to find the accurate 
+volume of sodium hydrogensulfate solution needed to neutralise the 
+25.0 cm3&nbsp;of&nbsp;sodium&nbsp;hydroxide&nbsp;solution"	"M1 fill a burette (with sodium hydrogensulfate)<br>&nbsp;M2 add sodium hydrogensulfate until the indicator 
+changes colour 
+ 
+M3 swirl (the conical flask)<br>&nbsp;M4 add sodium hydrogensulfate dropwise near to 
+the endpoint/end <br>&nbsp;M5 repeat until concordant results"
+In light alkaline conditions colour of universal indicator is&nbsp;	Blue/Purple
+"Explain, in terms of bonds broken and bonds made, why this reaction 
+is&nbsp;exothermic"	"M1 more energy is given out when the bonds are made <br>&nbsp;M2 than is taken in when the bonds are broken<br>&nbsp;OR <br>&nbsp;M1 Breaking bonds is endothermic/takes in energy and 
+making bonds is exothermic/releases energy<br>&nbsp;M2 More energy is released than taken in"
+"(ii) The cracking of tetradecane is shown in the equation.
+<br>C14
+H30
+   →   2C3
+H6
+   +   C8
+H18
+<br>&nbsp;Explain why there is a high demand for both of the products"	"M1 alkenes / propene / C3H6 can be used to make 
+(addition) polymers / plastics <br>&nbsp;M2 (because) they have double bonds / are 
+unsaturated <br>&nbsp;M3 shorter alkanes / octane / C8H18 are used as 
+fuels / petrol<br>&nbsp;M4 (because) they have lower boiling points / are 
+more flammable"
+how should barium be stored	"in/under any one of the following: 
+(paraffin/mineral) oil/petroleum (oil)/(liquid) paraffin"
+When aqueous sodium hydroxide&nbsp; is added to a solution containing copper(II) ions , a displacement reaction occurs	copper(II) hydroxide
+Chlorine gas colour	Green
+"The student repeated Boyle’s experiment using iron and dilute sulfuric acid.
+   State two observations that he could have made"	"bubbles / fizzing / effervescence Accept gas formed /given off 1 
+     Ignore any name or formula  
+   M2 iron/solid disappears 
+OR 
+green/colourless solution (forms)"
+Suggest property of hydrigen making it good for ballons	low density / less dense than air
+"Helium is now used instead of hydrogen to fill balloons.
+   State the property of helium that makes it more suitable than hydrogen for 
+filling balloons"	"non-flammable 
+OR 
+does not burn / explode (when ignited)"
+Suggest one problem in measuring the mass of a nail after rusting.	"nail is wet / needs drying 
+OR 
+rust absorbs water/is wet / rust falls off"
+what effect does carbon dioxide have during the extraction of metals.	"electrodes burn /get smaller / decrease (in mass) 
+/ have to be replaced"
+Give two uses and property of carbon dioxide&nbsp;	"M1 carbonating drinks / in drinks<br>M2 soluble (in water) / reacts with water
+<br>M3 fire extinguishers / putting out fires <br>&nbsp;M4 denser than air / does not support combustion"
+Mass of electron	"0.0005 to 
+0.0006 or  
+1/1800 to 
+1/2000"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-5-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""e629fe43cbea475196dd37dd1328a117-ao-5-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp9wcw11cd.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"Give a reason why crystals form when the saturated solution cools from 50 °C 
+to room temperature."	"the solubility decreases (as the temperature 
+decreases)"
+"Give one observation that is different when a small piece of potassium, 
+instead of lithium, is added to water"	"potassium melts / turns into a ball / potassium 
+moves faster / faster effervescence/ 
+(lilac/purple/pink) flame"
+Explain why fermentation is done in the absence of air	"M1 oxygen (in the air) would react with ethanol/ 
+alcohol<br>&nbsp;M2 to form ethanoic acid"
+Suggest the health benefits to a human of adding fruit to the yoghurt	 fruit provides vitamin C to prevent scurvy (1) <br>&nbsp; roughage/fibre to help peristalsis (1)
+Explain why the aorta has a thicker wall than the capillary.	"wall contains muscle/elastic tissue (1) <br><br>&nbsp; blood is under high pressure from the left 
+ventricle (1) <br>&nbsp; aorta needs to expand (1) <br>&nbsp; need to transport more blood (1)"
+"Explain why the mean maximum lung volume for males and females is similar 
+at age&nbsp;7 but is different at age&nbsp;25"	"mean maximum lung volume for males is greater than females 
+for 16 and 25 (1)<br>&nbsp; males grow more than females (1) <br>&nbsp; greater difference from puberty/equivalent (1) <br>&nbsp; males continue to grow from 16 to 25 (1)"
+how would you know that ethyl ethanoate has formed	Esters have a distinctive smell<br>Liquied ester floats on top of mixture
+Difference between addition and condensation polymerisation	"<h3>➤ Addition Polymerisation</h3>
+<ul>
+<li>
+<div>Uses <strong>alkenes (C=C)</strong></div>
+</li>
+<li>
+<div>Double bond breaks</div>
+</li>
+<li>
+<div>Only <strong>one product formed</strong></div>
+</li>
+<li>
+<div><strong>No small molecule eliminated</strong></div>
+</li>
+<li>
+<div>Repeating unit contains <strong>all atoms of monomer</strong></div>
+</li>
+</ul>
+<h3>➤ Condensation Polymerisation</h3>
+<ul>
+<li>
+<div>Uses monomers with <strong>two functional groups</strong></div>
+</li>
+<li>
+<div>Forms <strong>ester or amide link</strong></div>
+</li>
+<li>
+<div><strong>Small molecule eliminated</strong> (e.g. water / HCl)</div>
+</li>
+<li>
+<div>Produces <strong>polymer + small molecule</strong></div>
+</li></ul>"
+What is meant by concordant results	(results that are) within 0.2(0) (cm3) of each other
+Raw metal for hydrogen	natural gas / water/ hydrocarbons
+HNO<sub>3</sub>&nbsp;Name of the substance	nitric acid / nitric(V) acid
+"<img src=""paste-e5291137fded4880878d61c35b975c4f71cb14d0.jpg"">"	<div>More than one compound can have the same molecular formula because:</div><ul><li><div>The compounds have the same number of atoms<br><b>AND</b><br>The same types of atom;&nbsp;[1 mark]</div></li><li><div>But, they have a different structural / displayed formula<br><b>OR</b><br>They have a different arrangement of atoms (in 3-D space)<br><b>OR</b><br>They have different structures;&nbsp;[1 mark]</div></li></ul>
+What ismeant by the term biopolyester&nbsp;	(a polyester that) is biodegradable
+Purpose of making an alloy&nbsp;	<div>ii) The purpose of making alloys is:</div><div>Any&nbsp;<b>one&nbsp;</b>from:</div><ul><li><div>To change the properties of the original metal</div></li><li><div>To make it harder / stronger</div></li><li><div>To make it more resistant to corrosion</div></li></ul>
+"Two ways of disposing of polymers such as poly(propene) are
+<br>&nbsp; burying them in landfill sites
+<br>&nbsp; burning them to release heat energy
+<br>Discuss the environmental problems caused by these two methods of disposal."	"M1 polymers/poly(propene) will remain in landfill 
+indefinitely OWTTE <br>&nbsp;M2 (as they) are inert /unreactive/do not biodegrade <br>&nbsp;M3 burning produces toxic gases"
+Why do you not get all chlorine gas while doing electroylsis.	Some chloring gas dissolve.

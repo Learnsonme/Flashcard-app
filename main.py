@@ -1,0 +1,67 @@
+from fastapi import FastAPI
+from models import Subject , engine, Card, Topic, User
+from sqlalchemy.orm import sessionmaker
+from pydantic import BaseModel
+from passlib.context import CryptContext
+from jose import jwt
+
+SECRET_KEY = "This is confidental"
+Algorithm = "HS256"
+
+class SignupRequest(BaseModel):
+    email: str
+    password : str
+
+class LoginRequest(BaseModel):
+    email: str
+    password : str
+
+pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+app = FastAPI()
+Session = sessionmaker(bind=engine)
+
+@app.get("/")
+def read_root():
+    return {"message":"Flashcard API is running"}
+
+@app.get("/subjects")
+def get_subjects():
+    session = Session()
+    subjects = session.query(Subject).all()
+    result = []
+    for subject in subjects:
+        result.append({"id":subject.id, "name":subject.name , "exam_board":subject.exam_board})
+    session.close()
+    return result
+
+@app.get("/cards/{subject_id}")
+def get_cards(subject_id: int):
+    session = Session()
+    cards = session.query(Card).join(Topic).filter(Topic.subject_id == subject_id).all()
+    cards_list = []
+    for card in cards:
+        cards_list.append({"id":card.id,"Question":card.question,"Answer":card.answer})
+    session.close()
+    return cards_list
+
+@app.post("/signup")
+def signup(request: SignupRequest):
+    session = Session()
+    hashed_password = pwd_context.hash(request.password)
+    session.add(User(email=request.email, password_hash=hashed_password))
+    session.commit()
+    return {"message":"User created"}
+
+@app.post("/login")
+# test email: test@gmail.com password:testme1234
+def login(request: LoginRequest):
+    session = Session()
+    email_verify = session.query(User).filter_by(email=request.email).first()
+    if email_verify == None:
+        return {"message":"Email not found"}
+    password_check = pwd_context.verify(request.password,email_verify.password_hash)
+    if password_check :
+        login_token = jwt.encode({"user_id":email_verify.id},key=SECRET_KEY,algorithm=Algorithm)
+        return {"message":"Successful login","token":login_token}
+    else:
+        return {"message":"Invalid password"}

@@ -1,0 +1,1460 @@
+#separator:tab
+#html:true
+What is mode/Modal value	the number occuring most often
+<h3>What is the median/midpoint?</h3>	The<b>&nbsp;median</b>&nbsp;is the&nbsp;<b>middle&nbsp;</b>value when you put values<b>&nbsp;in size order</b>
+<h3>What is the mean?</h3>	The&nbsp;<b>mean</b>&nbsp;is the&nbsp;<b>sum</b>&nbsp;of the values&nbsp;<b>divided&nbsp;</b>by the&nbsp;<b>number&nbsp;</b>of values
+Mean in histogram	first find the midpoint of class width<br>then multily with fequency <br>add that colum fx<br>divide it by the total fequency
+Median in histogram	First divide frequency<br>Keep adding up frequency until reach middle value<br>that Class width is median
+Mode in an histogram	The most highest frequency
+Congruency Condition	SAS<br>SSS<br>ASA
+Curved surdace area of a cone&nbsp;	<strong>πrl</strong>
+Volume of Pyramid	1/3 x base area x height
+Volume of hemisphere	2/3<strong>πr<sup>3</sup></strong>
+Area of sphere	4<strong>πr<sup>2</sup></strong>
+Volume of cone	1/3<strong>πr<sup>2</sup>h</strong>
+Area of Sphere	4<strong>πr<sup>2</sup></strong>
+Volume of sphere	4/3<strong>πr<sup>3</sup></strong>
+Volume	area of cross section x depth
+Pythagoreus therum	a<sup>2</sup>+b<sup>2</sup>=c<sup>2</sup>
+Are of Rhombus(Kite)	1/2 x d<sup>1</sup>xd<sup>2</sup>
+Area of sector	x/360 x&nbsp;<strong>πr<sup>2</sup></strong>
+Arc of sector	x/360 x 2<strong>πr</strong>
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c66ed98d37bf4f5a81c6284f761952d3-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpru4zjils.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c66ed98d37bf4f5a81c6284f761952d3-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpru4zjils.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c66ed98d37bf4f5a81c6284f761952d3-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpru4zjils.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c66ed98d37bf4f5a81c6284f761952d3-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpru4zjils.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c66ed98d37bf4f5a81c6284f761952d3-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpru4zjils.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""c66ed98d37bf4f5a81c6284f761952d3-ao-3-A.svg""></div>
+  <div id=""io-original""><img src=""tmpru4zjils.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+<i>soh</i>	<b>s</b>in(<i>θ</i>) =&nbsp;<b>o</b>pposite /&nbsp;<b>h</b>ypotenuse
+<i>cah</i>	<b>c</b>os(<i>θ</i>) =&nbsp;<b>a</b>djacent /&nbsp;<b>h</b>ypotenuse
+<i>.toa</i>	<b>t</b>an(<i>θ</i>) =&nbsp;<b>o</b>pposite /&nbsp;<b>a</b>djacent
+"<img alt=""Proving the Intersecting Chord Theorem | Geometry Help"" src=""OIP.E3LUb2UF1A4liWK0xajlxAAAAA"">"	CPxPD=APxPB
+"<img alt=""NA - 7 Intersecting Chord Theorem (Outside) – GeoGebra"" src=""material-yTjGHZma.png"">"	(AB+BX)BX=(DC+CX)CX
+Circle therum	Angle in semicircle is 90<br>Tangent and Radius meets at 90<br>Two Radi form an Isoceles triangle<br>Two tangents from a point to the circle is equal<br>Angle in same segment are equal<br>Angle subtended at cener is twice the angle at the cirumfrence<br>Opposite angles of a cyclic quadrilateral add up to 180<br>If diameter bisects cord than its prependicular to diameter<br>Alternate segment therum
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""6521b024209d46ca8b5a3fa9e0a28b7f-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpjdc2gu7l.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""6521b024209d46ca8b5a3fa9e0a28b7f-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpjdc2gu7l.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f6b9048a7f1a486d894c29c74f04b73d-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmp7753qr80.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""f6b9048a7f1a486d894c29c74f04b73d-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmp7753qr80.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""97221b11daab4e5ea63d9cd10ab7b726-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpk6nxhsht.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""97221b11daab4e5ea63d9cd10ab7b726-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpk6nxhsht.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+Sum of exterior in ploygon is always.....	360 degrees
+Sum of all interior angles	(n-2)x180
+Interior angle + exterior angle	=180 degrees
+Size of each exterior angle =	360/ number of sides
+Size of interior angle	180 - size of each exterior angle
+ax<sup>2</sup>+bx+c	"<img alt=""Formula Clipart Free For Download - B Square Root B2 4ac 2a - Free ..."" src=""138-1388050_formula-clipart-free-for-download-b-square-root-b2-4ac-2a.png"">"
+Direct proportion	A=kB
+Inverse proprtion	A=k/B
+Area of trangle, 2	"area = (1/2) · b · h<br><span style=""font-weight: 700;"">Area=</span><span style=""font-weight: 700;"">1/2 absinC</span>"
+Sine rule	"<img alt=""Maths Tutorial: Trigonometry Law of Sines / Sine Rule | Matematicas ..."" src=""388ee8be8d18856516d02218e79e0d1d.jpg"">"
+Cosine rule	"<img alt=""The Law of Cosines - YouTube"" src=""maxresdefault.jpg"">"
+Pythagorean’s therum is only for&nbsp;	Right angled triangles&nbsp;
+When two perpendiculars line reciprocal	"m1​×m2​=−1
+<ul>
+<li>
+<div>m1m_1m1​ = gradient of the first line (here PQ)</div>
+</li>
+<li>
+<div>m2m_2m2​ = gradient of the line perpendicular to it</div></li></ul>"
+3d pythagores therum	x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>=d<sup>2</sup>
+an even integer is	2n
+different integer	2m
+odd integer	2n + 1
+Mid point formula	"<img src=""paste-7904740d2d32e400e6da555ffa7045ebc5dc3fc1.jpg"">"
+Surface area of cylinder&nbsp;	"<span style=""caret-color: rgb(238, 240, 255); color: rgb(238, 240, 255); font-family: &quot;Google Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 18px; -webkit-tap-highlight-color: rgba(255, 255, 255, 0); -webkit-text-size-adjust: 100%; background-color: rgb(31, 31, 31);"">2πr² + 2πrh</span>"
+square root ab =	square root A and square root B
+1st degree equation (linear)	"<li><div>Highest power of the unknown (x) is 1.</div>
+</li>
+<li>
+<div>Example: 2x+5=02x + 5 = 02x+5=0</div>
+</li>
+<li>
+<div>Solve: 2x=−5⇒x=−522x = -5 \Rightarrow x = -\frac{5}{2}2x=−5⇒x=−25​</div></li>"
+2nd degree equation (quadratic)	"<li><div>Highest power of x is 2.</div>
+</li>
+<li>
+<div>Example: x2−5x+6=0x^2 - 5x + 6 = 0x2−5x+6=0</div>
+</li>
+<li>
+<div>Solve: Factorise: (x−2)(x−3)=0(x-2)(x-3)=0(x−2)(x−3)=0 → x=2x=2x=2 or x=3x=3x=3</div></li>"
+3rd degree equation (cubic)	"<ul><li><div>Highest power of x is 3.</div>
+</li>
+<li>
+<div>Example: x3−6x2+11x−6=0x^3 - 6x^2 + 11x - 6 = 0x3−6x2+11x−6=0</div>
+</li>
+<li>
+<div>Solve: Find a factor first, e.g. x−1=0x-1=0x−1=0 → x=1x=1x=1</div>
+</li>
+<li>
+<div>Divide cubic by (x−1)(x-1)(x−1) → quadratic (x−2)(x−3)(x-2)(x-3)(x−2)(x−3) → x=2,3x=2,3x=2,3</div>
+</li>
+<li>
+<div>Full solution: x=1,2,3x=1,2,3x=1,2,3</div>
+</li></ul>"
+"<img alt=""MESURATION FORMULAES FOR SQUARE, TRAPEZIUM, RHOMBUS"" src=""1000px-Square_-_black_simple.svg.png"">state symmetry,rotational,parallel side, angle, length"	"<img src=""paste-c75af42f63dc436377caf81e95efbdd644cc9980.jpg"">"
+"<img alt=""Square rectangle shape - Transparent PNG &amp; SVG vector file"" src=""b8fa8f291632f8fe68842e4fb100d8e0-square-rectangle-shape-by-vexels.png"">State symmetry, rotational, angles, and parllel sides"	"<img src=""paste-29831e90e24d343ec3bda6881966e7555fd8449f.jpg"">"
+"<img alt=""Rhombus – Definition, Properties, Formulas"" src=""OIP.8gQVP8vD5SGGpXPpXfOxuwHaFw"">State, sides eual, angles, parallel sides, symmetry, rotational symmetry"	"<img src=""paste-aa1d3c4d4d2bc392e4ec6c79bbf8bf16103a4f11.jpg"" width=""583"">"
+"<img alt=""Paralelograma Imagem"" src=""OIP.BTAxtcbbJipQ8fwq0d_DfQHaED"">State angle, sides, parallel, symmetry, rotational"	"<img src=""paste-37dfcf03fe39eff97811bb078d7130690adff6be.jpg"">"
+"<img alt=""Shapes – Definition, Types, FAQs, Practice Problems, Examples"" src=""Trapezium-in-geometry.png"">State parallelsifes summetry rotational and exception"	"<img src=""paste-fffbd44567dc42c570940f945e8144db00125f18.jpg"">"
+"<img alt=""Kite geometric shape stock vector. Illustration of line - 252585273"" src=""kite-geometric-shape-black-outlines-white-background-kite-geometric-shape-252585273.jpg"">State eual sides, angles symmetry and rotational symmetry"	"<img src=""paste-ab33bbfe04276fcdefda715bda570ccd69b6238a.jpg"">"
+Ptolemy’s Theorem:	"AB⋅CD+AD⋅BC=AC⋅BD<img alt=""Ptolemy's theorem - HandWiki"" src=""1200px-Ptolemy_equality.svg.png"">"
+<strong>properties of a cyclic quadrilatera</strong>	"<li><div><strong>Definition:</strong> A cyclic quadrilateral is a four-sided shape where all the corners (vertices) lie on a circle.</div>
+</li>
+<li>
+<div><strong>Opposite angles:</strong> The sum of the opposite angles is always <strong>180°</strong>. For example, if one angle is 70°, the opposite angle will be 110°.</div>
+</li>
+<li>
+<div><strong>Exterior angle property:</strong> An exterior angle of a cyclic quadrilateral equals the interior opposite angle.</div>
+</li>
+<li>
+<div><strong>Special cases:</strong> Rectangles and squares are cyclic because their opposite angles sum to 180° (90° + 90°).</div>
+</li>
+<li>
+<div><strong>Ptolemy’s theorem:</strong> For a cyclic quadrilateral, the product of the diagonals equals the sum of the products of opposite sides:<br>
+<strong>AC × BD = AB × CD + AD × BC</strong></div>
+</li>
+<li>
+<div><strong>Not all quadrilaterals are cyclic:</strong> Only those that can fit perfectly around a circle.</div>
+</li>
+<li>
+<div><strong>Side-angle relation:</strong> Other than opposite angles, there’s no fixed relation between sides and angles.</div></li>"
+<table><tbody><tr><th></th></tr></tbody></table><table><tbody><tr><th>Cumulative Frequency</th></tr></tbody></table>	adding up the frequncy down the table
+Indevependent events	"<ul><li><div><strong>Independent events</strong>: The outcome of one event <strong>does not affect</strong> the outcome of the other.</div>
+</li>
+</ul>
+<div><strong>Rule:</strong></div>
+P(A&nbsp;and&nbsp;B)=P(A)×P(B)P(A \text{ and } B) = P(A) \times P(B)P(A&nbsp;and&nbsp;B)=P(A)×P(B)<br>"
+Mutually excluive events	<strong>Mutually exclusive events</strong> are events that <strong>cannot happen at the same time</strong>.<br>P(A and B) =P(A) x P(B)
+Conditional probability	"<strong>Simple conditional probability for combined events</strong> is about finding the probability of one event <strong>happening given that another event has already happened</strong>.<img src=""paste-9091706a383f762f2ea8d97e198bf25bd8589e48.jpg"">"
+Expected frequency	It is the <strong>number of times you would expect an event to occur</strong> if the experiment were repeated many times, based on the probability of the event.<br>Expected&nbsp;frequency=Probability&nbsp;of&nbsp;the&nbsp;event×Total&nbsp;number&nbsp;of&nbsp;trials
+Distance for a line with two points	"<img src=""paste-074de4c9d43bc691ec5cd1c3db20114eef45c533.jpg"">"
+Natural numbers	1,2,3,....
+Whole numbers	0,1,2,3
+Integres	-4,-3,-2,-1,0,1,2,3,4
+Fraction	m/n
+Rational numbers	Any number which can be represented in the form of p/q
+Irrational numbers	A number which cannot be represented in the form of p/q&nbsp;
+Real numbers	All rational + irrational numbers
+"<img alt=""Types of graphs image 1 1"" src=""Types-of-graphs-image-1-1.svg"" width=""606"">What graph tis this"	Straight line y=mx + c
+"<img alt=""Types of graphs image 2 1"" src=""Types-of-graphs-image-2-1.svg"" width=""610""><br>What graph is this ?"	Quadratic
+"<img alt=""svg+xml;nitro empty id=ODg0OjUwMg== 1;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNTYwIDM2OCIgd2lkdGg9IjU2MCIgaGVpZ2h0PSIzNjgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PC9zdmc+"" src=""Types-of-graphs-image-3-1.png"" width=""614""><br>What graph is this?"	Cubic
+"<img alt=""Types of graphs image 4 1"" src=""https://cdn-ildeonj.nitrocdn.com/aqvkkZYZbGuRYrvFWOruinqOcGLcmRRD/assets/images/source/rev-15c5309/thirdspacelearning.com/wp-content/uploads/2021/09/Types-of-graphs-image-4-1.svg"" width=""591""><br>What graph is this?"	<strong>Exponential graphs y=2<sup>x</sup></strong>
+"<img alt=""Types of graphs image 5 1"" src=""Types-of-graphs-image-5-1.svg""><br>What graph is this ?"	"<strong>Reciproccal graph&nbsp;</strong><span style=""font-weight: inherit;""><span style=""font-weight: inherit;"">y</span><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;"">=</span><span style=""font-weight: inherit;""></span></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;"">x/</span></span></span></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""></span></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;"">1</span></span></span></span></span><span style=""font-weight: inherit;"">​</span><br></span></span></span></span>"
+"<img alt=""Types of graphs image 6 1"" src=""Types-of-graphs-image-6-1.svg"" width=""454""><br>What graph is this ?"	"<span style=""font-weight: inherit;""><span style=""font-weight: inherit;"">x</span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;"">2</span></span></span></span></span></span></span></span><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;"">+</span><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;"">y</span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;"">2</span></span></span></span></span></span></span></span><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;"">=</span><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;"">r</span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""><span style=""font-weight: inherit;""></span><span style=""font-weight: inherit;""><span style=""font-weight: inherit;"">2</span></span></span></span></span></span></span></span>"
+ax<sup>2</sup>+bx+c factorizing	a + c = ac<br>b = b<br><br>ax<sup>2</sup>-bx+bx + c<br>(ax-b) (x-b)
+5<strong>&gt;3</strong>	5 is greater than 3
+2<b>&lt;</b>4	2 is less than 4
+x<sup>2</sup>+bx complete the square when&nbsp; b half = p	(x+p)<sup>2</sup>-p<sup>2</sup>
+Addition in bounds&nbsp;	lb + ub
+Subtraction	dominant number first<br>LB - UB
+Multiplication bounds	LB X LB
+Division	Dominant number first<br>LB/UB
+Matrix is always from what to what ?	Rows x columns&nbsp;
+Matrix (AB)C = A(BC)	Associative
+A(B + C) = AB + AC	Distributive&nbsp;
+Ab is not equal to BA&nbsp;	Not commutative
+Inverse matrix formula	"<img alt=""Inverse of a 2x2 matrix formula - YouTube"" src=""maxresdefault-25feb89e85e017a2fda617519ac1e2cce15ba235.jpg"">"
+What are the types of transformation	Translation<br>Reflection<br>Rotation<br>Enlargment
+Reflection over x axis: (x,y)	(x,y)- (x,-y)
+Relection over y axis: (x,y)	(x,y) _ (-x,y)
+Cos A&nbsp; formula	"<img src=""paste-a20b44c9e37bbc48b1bae87a8819bdfd9ea38bb2.jpg"">"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-5-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-5-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-6-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""0a1cdc72f1f642098ee3bef7f4362cde-ao-6-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpqqit6clz.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-1-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-1-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-2-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-2-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-3-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-3-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-4-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-4-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-5-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-5-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-6-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-6-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-7-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-7-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-8-Q.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+<div id=""io-footer""></div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"	"
+<div id=""io-header""></div>
+<div id=""io-wrapper"">
+  <div id=""io-overlay""><img src=""05cc60c0d03543b8a8c604060703b277-ao-8-A.svg"" /></div>
+  <div id=""io-original""><img src=""tmpgzpr5svw.jpg"" /></div>
+</div>
+
+<button id=""io-revl-btn"" onclick=""toggle();"">Toggle Masks</button>
+<div id=""io-extra-wrapper"">
+  <div id=""io-extra"">
+    
+    
+    
+    
+  </div>
+</div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = ""visible"";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
+
+"
+Parallelogram area vector	"<img src=""paste-86ca6c746b92833cdb2ee9dd8b69dd952ba66dce.jpg"">"
+Modulus of vector	"<img src=""paste-92526f6b8284fd1c590683b3e72572b7db8d4f54.jpg"">"
+What is a <b>unit vector</b>?	A vector with a modulus (magnitude) of exactly <b>1</b>.
+Under what specific condition (SSA) does the <b>ambiguous case</b> of the Sine Rule occur?	When you are given two sides and a <b>non-included acute angle</b>, and the side <b>opposite</b> the angle is <b>shorter</b> than the other side.
+If $\sin \theta = 0.5$, what are the two possible values for $\theta$ in the ambiguous case?	"<b>Back:</b> 1. $\theta = 30^\circ$ (Acute)
+2. $\theta = 180^\circ - 30^\circ = 150^\circ$ (Obtuse)"
+Semi-perimeter formula	"<img src=""paste-f2d51bcdd1c26df03c6884617a8e45b5dd699ae5.jpg"">"
+Heron's formula	"<img src=""paste-54eaf22f59f5d6f3d0bcca63ad783e67df306c63.jpg"">"
+The incircle formula&nbsp;	"<img src=""paste-d088d7dc50790befe2ec30ae22f91e3bba67e3cd.jpg"">"
+When yuo have a tangent and secant, what is the formula ?	(Tangent length)² = (whole secant length) × (external part of secant)
+What is a Reducing Agent?	Reducing agent loses electrons.
+What is an Oxidising Agent?	Oxidising agent gains electrons.
