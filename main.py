@@ -10,17 +10,18 @@ from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 import os
 from fastapi.middleware.cors import CORSMiddleware
 
+app = FastAPI()
+
 app.add_middleware(
-    CORSMiddleware, 
+    CORSMiddleware,
     allow_origins=["*"],
     allow_methods=["*"],
     allow_headers=["*"],
-    )
+)
 
 security = HTTPBearer()
 load_dotenv()
 SECRET_KEY = os.getenv("SECRET_KEY")
-SECRET_KEY = "This is confidental"
 Algorithm = "HS256"
 
 class SignupRequest(BaseModel):
@@ -36,7 +37,6 @@ class ProgressRequest(BaseModel):
     correct: bool
 
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
-app = FastAPI()
 Session = sessionmaker(bind=engine)
 
 @app.get("/")
@@ -69,7 +69,7 @@ def signup(request: SignupRequest):
     hashed_password = pwd_context.hash(request.password)
     session.add(User(email=request.email, password_hash=hashed_password))
     session.commit()
-    return {"message":"User created"}
+    return {"message":"User created!"}
 
 @app.post("/login")
 # test email: test@gmail.com password:testme1234

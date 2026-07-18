@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+    MathJax = {
+    tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']]
+        }
+    };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+   body {
+    background-color: #3C1654;
+    font-size: 25px;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+#subjects button {
+    background-color: #8a41b8;
+    height: 70px;
+    width: 140px;
+    padding: 11px;
+    border-radius: 11px;
+    color: white;
+    margin: 8px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#subjects button:focus {
+    outline: 2px solid white;
+}
+
+.flashcard {
+    padding: 20px;
+    border-radius: 11px;
+    height: 400px;
+    width: 600px;
+    background-color: lavender;
+    color: #3C1654;
+    margin: 20px auto;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    overflow: auto;
+    box-sizing: border-box;
+}
+
+.flashcard button {
+    padding: 11px;
+    margin: 6px;
+    border-radius: 11px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#login_page, #signup_page {
+    color: white;
+    margin-top: 20px;
+}
+
+#login_page input, #signup_page input {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    margin: 4px;
+}
+</style>
+</head>
+
+<body>
+<div id="subjects"></div>
+<div id="cardsContainer"></div>
+<div id="login_page">
+    <input type="email" id="email_user">
+    <input type="password" id="password_user">
+    <button id="loginButton">Login</button>
+</div>
+<div id="signup_page">
+    <input type="email" id="email_user_signup">
+    <input type="password" id="password_user_signup">
+    <button id="signupButton">Signup</button>
+</div>
+    <script>
+        let currentCards = []
+        let currentIndex = 0
+        let user_token = null;
+        fetch("http://127.0.0.1:8000/subjects")
+  .then(response => response.json())
+  .then(data => {
+    const Container = document.getElementById("subjects");
+
+    data.forEach(subject => {
+      const button = document.createElement("button");
+      button.textContent = subject.name;
+
+      button.addEventListener("click", function (e) {
+        fetch(`http://127.0.0.1:8000/cards/${subject.id}`)
+          .then(response => response.json())
+          .then(cardsData => {
+            const cardsContainer = document.getElementById("cardsContainer");
+            cardsContainer.innerHTML = "";
+
+            cardsData.forEach(onecard => {
+              const card = document.createElement("div");
+              card.classList.add("flashcard");
+              card.innerHTML = onecard.Question;
+              MathJax.typesetPromise();
+
+              card.addEventListener("click", function (e) {
+                card.innerHTML = onecard.Answer;
+                MathJax.typesetPromise();
+                
+                              const correct_button = document.createElement("button");
+                              correct_button.style.backgroundColor = "green";
+                              correct_button.textContent = "Correct";
+                              correct_button.addEventListener("click", function (e) {
+                                e.stopPropagation();
+                                fetch("http://127.0.0.1:8000/progress", {
+                                  method: "POST",
+                                  headers: {
+                                    "Content-Type": "application/json",
+                                    "Authorization": `Bearer ${user_token}`
+                                  },
+                                  body: JSON.stringify({ card_id: onecard.id, correct: true })
+                                })
+                                  .then(response => response.json())
+                                  .then(data => console.log(data));
+                              });
+                              card.appendChild(correct_button);
+                
+                              const wrong_button = document.createElement("button");
+                              wrong_button.style.backgroundColor = "red";
+                              wrong_button.textContent = "Incorrect";
+                              wrong_button.addEventListener("click", function (e) {
+                                e.stopPropagation();
+                                fetch("http://127.0.0.1:8000/progress", {
+                                  method: "POST",
+                                  headers: {
+                                    "Content-Type": "application/json",
+                                    "Authorization": `Bearer ${user_token}`
+                                  },
+                                  body: JSON.stringify({ card_id: onecard.id, correct: false })
+                                })
+                                  .then(response => response.json())
+                                  .then(data => console.log(data));
+                              });
+                              card.appendChild(wrong_button);
+              });
+
+              cardsContainer.appendChild(card);
+            });
+          });
+      });
+
+      Container.appendChild(button);
+    });
+  });
+        const loginButton = document.getElementById("loginButton");
+        const email = document.getElementById("email_user");
+        const password = document.getElementById("password_user");
+        const login_page = document.getElementById("login_page");
+        loginButton.addEventListener("click", function(e){
+            fetch("http://127.0.0.1:8000/login", {
+                method: "POST",
+                headers: { "Content-Type": "application/json"},
+                body: JSON.stringify({ email: email.value, password: password.value })
+                })
+            .then( response => response.json()) 
+            .then(data => {
+                user_token = data.token 
+                login_page.innerHTML = `<h1>${data.message}</h1>`
+            })
+    
+        })
+
+        const email_signup = document.getElementById("email_user_signup");
+        const password_signup = document.getElementById("password_user_signup");
+        const signupButton = document.getElementById("signupButton");
+        const signup_page = document.getElementById("signup_page");
+        signupButton.addEventListener("click", function(e){ 
+            fetch("http://127.0.0.1:8000/signup", {
+                method: "POST",
+                headers:{ "Content-Type": "application/json"},
+                body: JSON.stringify({email: email_signup.value, password: password_signup.value})
+            })
+            .then(response => response.json())
+            .then(data => {
+                signup_page.innerHTML = `<h1>${data.message}</h1>`
+            })
+        })
+    </script>
+</body>
+</html>
