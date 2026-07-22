@@ -84,13 +84,6 @@ def login(request: LoginRequest):
         return {"message":"Successful login","token":login_token}
     else:
         return {"message":"Invalid password"}
-    
-@app.get("/protected-example")
-def protected_route(credentials: HTTPAuthorizationCredentials = Depends(security)):
-    token = credentials.credentials
-    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
-    user_id = decoded["user_id"]
-    return {"message": f"You are user {user_id}"}
 
 @app.post("/progress")
 def progress_tracking(request: ProgressRequest, credentials: HTTPAuthorizationCredentials = Depends(security)):
@@ -112,3 +105,20 @@ def progress_tracking(request: ProgressRequest, credentials: HTTPAuthorizationCr
     session.commit()
     session.close()
     return {"message":"Progress updated!"}
+
+@app.get("/dashboard")
+def subject_completion(credentials: HTTPAuthorizationCredentials = Depends(security)):
+    progress_report = []
+    token = credentials.credentials
+    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
+    user_id = decoded["user_id"]
+    session = Session()
+    subjects = session.query(Subject).all()
+    for subject in subjects:
+        total_cards = session.query(Card).join(Topic).filter(Topic.subject_id == subject.id).count()
+        total_completed_cards = session.query(Progress).join(Card).join(Topic).filter(
+        Topic.subject_id == subject.id,
+        Progress.user_id == user_id).count()
+        progress_report.append({"subject": subject.name, "seen": total_completed_cards, "total": total_cards})
+    user = session.query(User).filter(User.id == user_id).first()
+    return {"email": user.email, "progress": progress_report}

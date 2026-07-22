@@ -1,98 +1,482 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <script>
-    MathJax = {
-    tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']]
-        }
-    };
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)'], ['$', '$']]
+  }
+};
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 <style>
-   body {
-    background-color: #3C1654;
-    font-size: 25px;
-    text-align: center;
-    font-family: sans-serif;
+body {
+  background-color: #3C1654;
+  font-size: 25px;
+  text-align: center;
+  font-family: sans-serif;
+  margin: 0;
 }
 
 #subjects button {
-    background-color: #8a41b8;
-    height: 70px;
-    width: 140px;
-    padding: 11px;
-    border-radius: 11px;
-    color: white;
-    margin: 8px;
-    border: none;
-    font-size: 16px;
-    cursor: pointer;
+  background-color: #8a41b8;
+  height: 70px;
+  width: 140px;
+  padding: 11px;
+  border-radius: 11px;
+  color: white;
+  margin: 8px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
 }
 
 #subjects button:focus {
-    outline: 2px solid white;
+  outline: 2px solid white;
 }
 
 .flashcard {
-    padding: 20px;
-    border-radius: 11px;
-    height: 400px;
-    width: 600px;
-    background-color: lavender;
-    color: #3C1654;
-    margin: 20px auto;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 28px;
-    overflow: auto;
-    box-sizing: border-box;
+  padding: 20px;
+  border-radius: 11px;
+  height: 400px;
+  width: 600px;
+  background-color: lavender;
+  color: #3C1654;
+  margin: 20px auto;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  overflow: auto;
+  box-sizing: border-box;
 }
 
-.flashcard button {
-    padding: 11px;
-    margin: 6px;
-    border-radius: 11px;
-    border: none;
-    color: white;
-    font-size: 16px;
-    cursor: pointer;
+.flashcard-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
 }
 
-#login_page, #signup_page {
-    color: white;
-    margin-top: 20px;
+.flashcard-buttons {
+  margin-top: auto;
+  padding-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.flashcard-buttons button {
+  padding: 11px 20px;
+  border-radius: 11px;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+#modal-box {
+  background-color: #2a0f42;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  position: relative;
+}
+
+#close_button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#login_page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+#signup_page {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: white;
 }
 
 #login_page input, #signup_page input {
-    padding: 8px;
-    border-radius: 6px;
-    border: none;
-    margin: 4px;
+  width: 80%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+}
+
+#login_page button, #signup_page button {
+  width: 85%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#loginButton, #signupButton {
+  background-color: #8a41b8;
+  color: white;
+}
+
+#signup, #login {
+  background: none;
+  color: #d5adee;
+  text-decoration: underline;
+}
+
+#loginError, #signupMessage {
+  color: #ff8080;
+  font-size: 14px;
+  min-height: 18px;
+}
+
+#landing_page {
+  color: aliceblue;
+  background: #d5adee;
+  height: 800px;
+  width: 1200px;
+  max-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+#started_upon {
+  border: none;
+  color: white;
+  background-color: #8a41b8;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #212020c0;
+  color: white;
+}
+
+#Navlinks button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+#Navlinks img {
+  height: 18px;
+  vertical-align: middle;
+  margin-left: 5px;
+  filter: brightness(0) invert(1);
+}
+#dashboard_page{
+  background-color: #3C1654;
+  font-size: 25px;
+  text-align: center;
+  font-family: sans-serif;
+  margin: 0;
+  height: 100vh;
+  width: 100%;
+  justify-content: center;
+  opacity: 0;
+  display: none;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  flex-direction: column;
+  align-items: center;
+  color: whitesmoke;
+}
+#decks_page {
+  opacity: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  transition:  300ms cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+#deckList {
+  padding: 20px;
+  border-radius: 11px;
+  width: 90%;
+  height: 90vh;
+  background-color: lavender;
+  color: #3C1654;
+  margin: 20px auto;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  overflow: auto;
+  box-sizing: border-box;
 }
 </style>
 </head>
 
 <body>
+
+<div id="landing_page">
+  <h1>LearnSomeCards</h1>
+  <p>This is a flashcard website, targeted towards IGCSE students to further strengthen their grasp on topics ranging from maths to english.
+     They include the following subjects:<br>
+     Maths --> Edexcel IGCSE Maths B 4MB1/4MB2<br>
+     Biology --> Edexcel IGCSE Biology 4IB1/4IB2<br>
+     Chemistry --> Edexcel IGCSE Chemistry 4CH1/4CH2<br>
+     Physics --> Edexcel IGCSE Physics 4PH1/4PH2<br>
+     English --> English Language B 4EB1
+  </p>
+  <button id="started_upon">Get started</button>
+</div>
+
+<div id="navbar">
+  <div id="sitename">LearnSomeCards</div>
+  <div id="Navlinks">
+    <button id="Decks_button">Decks<img src="book-open.svg"></button>
+    <button id="Dashboard_button">Dashboard<img src="home.svg"></button>
+    <button id="Setting_button">Settings<img src="settings.svg"></button>
+  </div>
+</div>
+<div id="dashboard_page">
+  <h2 id="greeting">hELLO</h2>
+  <div id="deckList"></div>
+</div>
+</div>
+<div id="settings_page"></div>
+<div id="decks_page">
 <div id="subjects"></div>
-<div id="cardsContainer"></div>
-<div id="login_page">
-    <input type="email" id="email_user">
-    <input type="password" id="password_user">
-    <button id="loginButton">Login</button>
+<div id="singleCard" class="flashcard" style="display: none;"></div>
 </div>
-<div id="signup_page">
-    <input type="email" id="email_user_signup">
-    <input type="password" id="password_user_signup">
-    <button id="signupButton">Signup</button>
+<div id="overlay">
+  <div id="modal-box">
+    <button id="close_button">X</button>
+    <div id="login_page">
+      <input type="email" id="email_user" placeholder="Email">
+      <input type="password" id="password_user" placeholder="Password">
+      <div id="loginError"></div>
+      <button id="loginButton">Login</button>
+      <button id="signup">Don't have an account? Sign up here</button>
+    </div>
+    <div id="signup_page">
+      <input type="email" id="email_user_signup" placeholder="Email">
+      <input type="password" id="password_user_signup" placeholder="Password">
+      <div id="signupMessage"></div>
+      <button id="signupButton">Signup</button>
+      <button id="login">Have an account? Login here</button>
+    </div>
+  </div>
 </div>
-    <script>
-        let currentCards = []
-        let currentIndex = 0
-        let user_token = null;
-        fetch("http://127.0.0.1:8000/subjects")
+
+<script>
+let currentCards = [];
+let currentIndex = 0;
+let user_token = null;
+
+login_signup_button();
+main_page();
+
+const dashboard_page = document.getElementById("dashboard_page")
+const Decks_button = document.getElementById("Decks_button")
+const decks_page = document.getElementById("decks_page")
+const Dashboard_button = document.getElementById("Dashboard_button")
+const subjects = document.getElementById("subjects")
+const Setting_button = document.getElementById("Setting_button")
+const settings_page = document.getElementById("settings_page")
+
+Dashboard_button.addEventListener("click", function(e) {
+  dashboard_page.style.opacity = "0";
+  dashboard_page.style.pointerEvents = "none";
+  
+  dashboard_page.style.display = "flex";
+  decks_page.style.display = "none";
+  settings_page.style.display = "none";  
+  setTimeout(function () {
+
+      dashboard_page.style.opacity = "1";
+      dashboard_page.style.pointerEvents = "auto";
+    }, 10);
+})
+Decks_button.addEventListener("click", function(e) {
+  decks_page.style.opacity = "0";
+  decks_page.style.pointerEvents = "none";
+
+  decks_page.style.display = "flex";
+  dashboard_page.style.display = "none";
+  settings_page.style.display = "none";
+
+  setTimeout(function () {
+      decks_page.style.opacity = "1";
+      decks_page.style.pointerEvents = "auto";
+    }, 20);
+})
+Setting_button.addEventListener("click", function(e) {
+    settings_page.style.opacity = "0";
+    settings_page.style.pointerEvents = "none";
+
+  settings_page.style.display = "flex";
+  dashboard_page.style.display = "none";
+  decks_page.style.display = "none";
+  setTimeout(function () {
+      settings_page.style.opacity = "1";
+      settings_page.style.pointerEvents = "auto";
+    }, 10);
+})
+function main_page() {
+
+  const start_button = document.getElementById("started_upon");
+  const landing_page = document.getElementById("landing_page");
+  const overlay = document.getElementById("overlay");
+
+  start_button.addEventListener("click", function (e) {
+    landing_page.style.opacity = "0";
+    landing_page.style.pointerEvents = "none";
+    setTimeout(function () {
+      landing_page.style.display = "none";
+    }, 300);
+
+    overlay.style.display = "flex";
+    // force a reflow so the opacity transition actually plays
+    void overlay.offsetWidth;
+    overlay.style.opacity = "1";
+    overlay.style.pointerEvents = "auto";
+  });
+}
+
+function login_signup_button() {
+  const overlay = document.getElementById("overlay");
+  const signup_button = document.getElementById("signup");
+  const login_button = document.getElementById("login");
+  const login_page = document.getElementById("login_page");
+  const signup_page = document.getElementById("signup_page");
+  const close_button = document.getElementById("close_button");
+
+  signup_button.addEventListener("click", function (e) {
+    login_page.style.display = "none";
+    signup_page.style.display = "flex";
+  });
+
+  login_button.addEventListener("click", function (e) {
+    signup_page.style.display = "none";
+    login_page.style.display = "flex";
+  });
+
+  close_button.addEventListener("click", function (e) {
+    overlay.style.opacity = "0";
+    overlay.style.pointerEvents = "none";
+    setTimeout(function () {
+      overlay.style.display = "none";
+    }, 300);
+  });
+}
+
+function showCard() {
+  const card = currentCards[currentIndex];
+  const singleCard = document.getElementById("singleCard");
+
+  if (currentIndex >= currentCards.length) {
+    singleCard.style.display = "flex";
+    singleCard.innerHTML = "<h1>🎉 You've finished this deck!</h1>";
+    return;
+  }
+
+  singleCard.style.display = "flex";
+  singleCard.innerHTML = `<div class="flashcard-content">${card.Question}</div>`;
+  MathJax.typesetPromise();
+
+  singleCard.addEventListener("click", function (e) {
+    singleCard.innerHTML = `<div class="flashcard-content">${card.Answer}</div>`;
+    MathJax.typesetPromise();
+
+    const buttonRow = document.createElement("div");
+    buttonRow.classList.add("flashcard-buttons");
+
+    const correct_button = document.createElement("button");
+    correct_button.style.backgroundColor = "green";
+    correct_button.textContent = "Correct";
+    correct_button.addEventListener("click", function (e) {
+      e.stopPropagation();
+      fetch("http://127.0.0.1:8000/progress", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Authorization": `Bearer ${user_token}`
+        },
+        body: JSON.stringify({ card_id: card.id, correct: true })
+      })
+        .then(response => response.json())
+        .then(data => console.log(data));
+      currentIndex += 1;
+      showCard();
+    });
+    buttonRow.appendChild(correct_button);
+
+    const wrong_button = document.createElement("button");
+    wrong_button.style.backgroundColor = "red";
+    wrong_button.textContent = "Incorrect";
+    wrong_button.addEventListener("click", function (e) {
+      e.stopPropagation();
+      fetch("http://127.0.0.1:8000/progress", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Authorization": `Bearer ${user_token}`
+        },
+        body: JSON.stringify({ card_id: card.id, correct: false })
+      })
+        .then(response => response.json())
+        .then(data => console.log(data));
+      currentIndex += 1;
+      showCard();
+    });
+    buttonRow.appendChild(wrong_button);
+
+    singleCard.appendChild(buttonRow);
+  });
+}
+
+fetch("http://127.0.0.1:8000/subjects")
   .then(response => response.json())
   .then(data => {
     const Container = document.getElementById("subjects");
@@ -105,97 +489,107 @@
         fetch(`http://127.0.0.1:8000/cards/${subject.id}`)
           .then(response => response.json())
           .then(cardsData => {
-            const cardsContainer = document.getElementById("cardsContainer");
-            cardsContainer.innerHTML = "";
-
-            cardsData.forEach(onecard => {
-              const card = document.createElement("div");
-              card.classList.add("flashcard");
-              card.innerHTML = onecard.Question;
-              MathJax.typesetPromise();
-
-              card.addEventListener("click", function (e) {
-                card.innerHTML = onecard.Answer;
-                MathJax.typesetPromise();
-                
-                              const correct_button = document.createElement("button");
-                              correct_button.style.backgroundColor = "green";
-                              correct_button.textContent = "Correct";
-                              correct_button.addEventListener("click", function (e) {
-                                e.stopPropagation();
-                                fetch("http://127.0.0.1:8000/progress", {
-                                  method: "POST",
-                                  headers: {
-                                    "Content-Type": "application/json",
-                                    "Authorization": `Bearer ${user_token}`
-                                  },
-                                  body: JSON.stringify({ card_id: onecard.id, correct: true })
-                                })
-                                  .then(response => response.json())
-                                  .then(data => console.log(data));
-                              });
-                              card.appendChild(correct_button);
-                
-                              const wrong_button = document.createElement("button");
-                              wrong_button.style.backgroundColor = "red";
-                              wrong_button.textContent = "Incorrect";
-                              wrong_button.addEventListener("click", function (e) {
-                                e.stopPropagation();
-                                fetch("http://127.0.0.1:8000/progress", {
-                                  method: "POST",
-                                  headers: {
-                                    "Content-Type": "application/json",
-                                    "Authorization": `Bearer ${user_token}`
-                                  },
-                                  body: JSON.stringify({ card_id: onecard.id, correct: false })
-                                })
-                                  .then(response => response.json())
-                                  .then(data => console.log(data));
-                              });
-                              card.appendChild(wrong_button);
-              });
-
-              cardsContainer.appendChild(card);
-            });
+            currentIndex = 0;
+            currentCards = cardsData;
+            showCard();
           });
       });
 
       Container.appendChild(button);
     });
   });
-        const loginButton = document.getElementById("loginButton");
-        const email = document.getElementById("email_user");
-        const password = document.getElementById("password_user");
-        const login_page = document.getElementById("login_page");
-        loginButton.addEventListener("click", function(e){
-            fetch("http://127.0.0.1:8000/login", {
-                method: "POST",
-                headers: { "Content-Type": "application/json"},
-                body: JSON.stringify({ email: email.value, password: password.value })
-                })
-            .then( response => response.json()) 
-            .then(data => {
-                user_token = data.token 
-                login_page.innerHTML = `<h1>${data.message}</h1>`
-            })
-    
-        })
 
-        const email_signup = document.getElementById("email_user_signup");
-        const password_signup = document.getElementById("password_user_signup");
-        const signupButton = document.getElementById("signupButton");
-        const signup_page = document.getElementById("signup_page");
-        signupButton.addEventListener("click", function(e){ 
-            fetch("http://127.0.0.1:8000/signup", {
-                method: "POST",
-                headers:{ "Content-Type": "application/json"},
-                body: JSON.stringify({email: email_signup.value, password: password_signup.value})
-            })
-            .then(response => response.json())
-            .then(data => {
-                signup_page.innerHTML = `<h1>${data.message}</h1>`
-            })
-        })
-    </script>
+const loginButton = document.getElementById("loginButton");
+const email = document.getElementById("email_user");
+const password = document.getElementById("password_user");
+const loginError = document.getElementById("loginError");
+const overlayEl = document.getElementById("overlay");
+const navbar = document.getElementById("navbar");
+const subjectsDiv = document.getElementById("subjects");
+
+loginButton.addEventListener("click", function (e) {
+  loginError.textContent = "";
+  fetch("http://127.0.0.1:8000/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email: email.value, password: password.value })
+  })
+    .then(response => response.json())
+    .then(data => {
+      if (data.token) {
+        user_token = data.token;
+        // close the modal
+        overlayEl.style.opacity = "0";
+        overlayEl.style.pointerEvents = "none";
+        setTimeout(function () {
+          overlayEl.style.display = "none";
+        }, 300);
+        // set up the dashboard
+        function update_dashboard() {}
+        fetch("http://127.0.0.1:8000/dashboard", {
+          method: "GET",
+          headers: {"Authorization": `Bearer ${user_token}`}})
+        .then(response => response.json())
+        .then(data => {
+          deckList = document.getElementById("deckList")
+          const greeting = document.getElementById("greeting")
+          greeting.textContent = `Welcome ${data.email}`
+          data.progress.forEach(subject => {
+           const overview = document.createElement("div");
+           overview.innerHTML = 
+           `<h3>${subject.subject}</h3>
+           <p>${subject.seen} out of ${subject.total}</p>
+           `
+           const progresstrack = document.createElement("div");
+           const progressfill = document.createElement("div");
+           // For the progress track
+           // Track
+           progresstrack.style.backgroundColor = '#ffffff';
+           progresstrack.style.border = '2px solid #000000';
+           progresstrack.style.borderRadius = '8px';
+           progresstrack.style.height = '12px';
+           progresstrack.style.width = '100%';
+
+           // Fill
+           progressfill.style.backgroundColor = '#8a41b8';
+           progressfill.style.height = '100%';
+           progressfill.style.borderRadius = '8px'; 
+           let percentage = (subject.seen / subject.total) * 100;
+           progressfill.style.width = `${percentage}%`;
+           progresstrack.appendChild(progressfill);
+           overview.appendChild(progresstrack);
+           deckList.appendChild(overview);
+
+          });
+          navbar.style.display = "flex";
+          dashboard_page.style.display = "flex";
+          dashboard_page.style.opacity = "1";
+          dashboard_page.style.pointerEvents = "auto";
+        });
+      } else {
+        loginError.textContent = data.message;
+      }
+      
+    });
+});
+
+
+const email_signup = document.getElementById("email_user_signup");
+const password_signup = document.getElementById("password_user_signup");
+const signupButton = document.getElementById("signupButton");
+const signupMessage = document.getElementById("signupMessage");
+
+signupButton.addEventListener("click", function (e) {
+  fetch("http://127.0.0.1:8000/signup", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email: email_signup.value, password: password_signup.value })
+  })
+    .then(response => response.json())
+    .then(data => {
+      signupMessage.textContent = data.message;
+    });
+});
+</script>
 </body>
 </html>
