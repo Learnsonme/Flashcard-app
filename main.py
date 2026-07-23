@@ -18,8 +18,9 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
+non_paid_Account = 0
 security = HTTPBearer()
+subject_security = HTTPBearer(auto_error=False)
 load_dotenv()
 SECRET_KEY = os.getenv("SECRET_KEY")
 Algorithm = "HS256"
@@ -53,15 +54,25 @@ def get_subjects():
     session.close()
     return result
 
-@app.get("/cards/{subject_id}")
-def get_cards(subject_id: int):
+@app.post("/cards/{subject_id}")
+def get_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = Depends(subject_security)):
+    global non_paid_Account
     session = Session()
+    if credentials == None:
+        if non_paid_Account >= 5:
+            return {"message":"Subscribe to review more cards!"}
+        non_paid_Account += 1 
+    else:
+        token = credentials.credentials
+        decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
+        user_id = decoded["user_id"]
+        currentIndex = session.query(Card).join(Topic).join(Progress).filter(Topic.subject_id == subject_id).filter(Progress.user_id == user_id).count()
     cards = session.query(Card).join(Topic).filter(Topic.subject_id == subject_id).all()
     cards_list = []
     for card in cards:
         cards_list.append({"id":card.id,"Question":card.question,"Answer":card.answer})
     session.close()
-    return cards_list
+    return {"cards_list": cards_list,"currentIndex": currentIndex}
 
 @app.post("/signup")
 def signup(request: SignupRequest):
@@ -122,3 +133,20 @@ def subject_completion(credentials: HTTPAuthorizationCredentials = Depends(secur
         progress_report.append({"subject": subject.name, "seen": total_completed_cards, "total": total_cards})
     user = session.query(User).filter(User.id == user_id).first()
     return {"email": user.email, "progress": progress_report}
+@app.post("/restart/{subject_id}")
+def reshuffle_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = Depends(security)):
+    token = credentials.credentials
+    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
+    user_id = decoded["user_id"]
+    session = Session()
+    card_ids = session.query(Card.id).join(Topic).filter(Topic.subject_id == subject_id)
+    cards_id = [c[0] for c in card_ids]
+    #add the rest of the script
+    session.query(Progress).filter(
+        Progress.card_id.in_(cards_id),
+        Progress.user_id == user_id 
+    ).delete(synchronize_session=False)
+    session.commit()
+    session.close()
+    return {"message": "Deck restarted!"}
+#complete the reshuffle feature

@@ -6,7 +6,6 @@ Base = declarative_base()
 
 class Subject(Base):
     __tablename__ = "subjects"
-
     id = Column(Integer, primary_key = True)
     name = Column(String)
     exam_board = Column(String)

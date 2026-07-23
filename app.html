@@ -287,6 +287,9 @@ body {
 <div id="settings_page"></div>
 <div id="decks_page">
 <div id="subjects"></div>
+<div id="studyProgressTrack" style="background-color:#fff; border-radius:8px; height:12px; width:600px; margin:10px auto;">
+  <div id="studyProgressFill" style="background-color:#8a41b8; height:100%; border-radius:8px; width:0%;"></div>
+</div>
 <div id="singleCard" class="flashcard" style="display: none;"></div>
 </div>
 <div id="overlay">
@@ -310,6 +313,7 @@ body {
 </div>
 
 <script>
+let current_subject = null;
 let currentCards = [];
 let currentIndex = 0;
 let user_token = null;
@@ -326,6 +330,7 @@ const Setting_button = document.getElementById("Setting_button")
 const settings_page = document.getElementById("settings_page")
 
 Dashboard_button.addEventListener("click", function(e) {
+  loadDashboard(); 
   dashboard_page.style.opacity = "0";
   dashboard_page.style.pointerEvents = "none";
   
@@ -412,6 +417,7 @@ function login_signup_button() {
 }
 
 function showCard() {
+  updateStudyProgress();
   const card = currentCards[currentIndex];
   const singleCard = document.getElementById("singleCard");
 
@@ -475,63 +481,14 @@ function showCard() {
     singleCard.appendChild(buttonRow);
   });
 }
-
-fetch("http://127.0.0.1:8000/subjects")
-  .then(response => response.json())
-  .then(data => {
-    const Container = document.getElementById("subjects");
-
-    data.forEach(subject => {
-      const button = document.createElement("button");
-      button.textContent = subject.name;
-
-      button.addEventListener("click", function (e) {
-        fetch(`http://127.0.0.1:8000/cards/${subject.id}`)
-          .then(response => response.json())
-          .then(cardsData => {
-            currentIndex = 0;
-            currentCards = cardsData;
-            showCard();
-          });
-      });
-
-      Container.appendChild(button);
-    });
-  });
-
-const loginButton = document.getElementById("loginButton");
-const email = document.getElementById("email_user");
-const password = document.getElementById("password_user");
-const loginError = document.getElementById("loginError");
-const overlayEl = document.getElementById("overlay");
-const navbar = document.getElementById("navbar");
-const subjectsDiv = document.getElementById("subjects");
-
-loginButton.addEventListener("click", function (e) {
-  loginError.textContent = "";
-  fetch("http://127.0.0.1:8000/login", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ email: email.value, password: password.value })
-  })
-    .then(response => response.json())
-    .then(data => {
-      if (data.token) {
-        user_token = data.token;
-        // close the modal
-        overlayEl.style.opacity = "0";
-        overlayEl.style.pointerEvents = "none";
-        setTimeout(function () {
-          overlayEl.style.display = "none";
-        }, 300);
-        // set up the dashboard
-        function update_dashboard() {}
+function loadDashboard() {
         fetch("http://127.0.0.1:8000/dashboard", {
           method: "GET",
           headers: {"Authorization": `Bearer ${user_token}`}})
         .then(response => response.json())
         .then(data => {
           deckList = document.getElementById("deckList")
+          deckList.innerHTML = "";
           const greeting = document.getElementById("greeting")
           greeting.textContent = `Welcome ${data.email}`
           data.progress.forEach(subject => {
@@ -565,7 +522,107 @@ loginButton.addEventListener("click", function (e) {
           dashboard_page.style.display = "flex";
           dashboard_page.style.opacity = "1";
           dashboard_page.style.pointerEvents = "auto";
-        });
+        });}
+const Restart_button = document.createElement("button")
+
+Object.assign(Restart_button.style, {
+  background: 'linear-gradient(135deg, #4f46e5, #06b6d4)', // Sleek modern gradient
+  color: '#ffffff',
+  border: 'none',
+  borderRadius: '8px',
+  
+  fontSize: '16px',
+  fontWeight: '600',
+  fontFamily: 'sans-serif',
+  
+  padding: '12px 24px',
+  cursor: 'pointer',
+  outline: 'none',
+  
+  // Visual FX (Shadows & Smooth Transitions)
+  boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
+  transition: 'transform 0.2s ease, box-shadow 0.2s ease',
+});
+
+
+Restart_button.addEventListener('mouseenter', () => {
+  Restart_button.style.transform = 'translateY(-2px)';
+  Restart_button.style.boxShadow = '0 6px 16px rgba(0, 0, 0, 0.2)';
+});
+
+Restart_button.addEventListener('mouseleave', () => {
+  Restart_button.style.transform = 'translateY(0)';
+  Restart_button.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
+});
+Restart_button.textContent = "Restart deck"
+Restart_button.addEventListener("click", function(e){
+fetch(`http://127.0.0.1:8000/restart/${current_subject}`, {
+  method: "POST",
+  headers: {"Authorization": `Bearer ${user_token}`},
+  body: JSON.stringify({subject_id: current_subject})
+})
+.then(response => response.json())
+.then(data => {
+  currentIndex = 0;
+  showCard();
+})
+
+})
+decks_page.appendChild(Restart_button)
+fetch("http://127.0.0.1:8000/subjects")
+  .then(response => response.json())
+  .then(data => {
+    const Container = document.getElementById("subjects");
+
+    data.forEach(subject => {
+      const button = document.createElement("button");
+      button.textContent = subject.name;
+
+      button.addEventListener("click", function (e) {
+        current_subject = subject.id;
+        fetch(`http://127.0.0.1:8000/cards/${subject.id}`,{
+        method: "POST",
+        headers: {"Authorization": `Bearer ${user_token}`}})
+          .then(response => response.json())
+          .then(cardsData => {
+            currentIndex = cardsData.currentIndex;
+            currentCards = cardsData.cards_list;
+            showCard();
+          });
+      });
+
+      Container.appendChild(button);
+    });
+  });
+
+const loginButton = document.getElementById("loginButton");
+const email = document.getElementById("email_user");
+const password = document.getElementById("password_user");
+const loginError = document.getElementById("loginError");
+const overlayEl = document.getElementById("overlay");
+const navbar = document.getElementById("navbar");
+const subjectsDiv = document.getElementById("subjects");
+
+loginButton.addEventListener("click", function (e) {
+  loginError.textContent = "";
+  fetch("http://127.0.0.1:8000/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email: email.value, password: password.value })
+  })
+    .then(response => response.json())
+    .then(data => {
+      if (data.token) {
+        user_token = data.token;
+        loadDashboard();
+        // close the modal
+        overlayEl.style.opacity = "0";
+        overlayEl.style.pointerEvents = "none";
+        setTimeout(function () {
+          overlayEl.style.display = "none";
+        }, 300);
+        // set up the dashboard
+
       } else {
         loginError.textContent = data.message;
       }
@@ -573,7 +630,11 @@ loginButton.addEventListener("click", function (e) {
     });
 });
 
-
+function updateStudyProgress() {
+  const progressFill = document.getElementById("studyProgressFill");
+  const percentage = (currentIndex / currentCards.length) * 100;
+  progressFill.style.width = `${percentage}%`;
+}
 const email_signup = document.getElementById("email_user_signup");
 const password_signup = document.getElementById("password_user_signup");
 const signupButton = document.getElementById("signupButton");
