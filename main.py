@@ -9,8 +9,9 @@ from fastapi import Depends, HTTPException
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 import os
 from fastapi.middleware.cors import CORSMiddleware
-
+from fastapi.staticfiles import StaticFiles
 app = FastAPI()
+app.mount("/media", StaticFiles(directory="media"), name="media")
 
 app.add_middleware(
     CORSMiddleware,
@@ -58,21 +59,19 @@ def get_subjects():
 def get_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = Depends(subject_security)):
     global non_paid_Account
     session = Session()
-    if credentials == None:
-        if non_paid_Account >= 5:
-            return {"message":"Subscribe to review more cards!"}
-        non_paid_Account += 1 
-    else:
-        token = credentials.credentials
-        decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
-        user_id = decoded["user_id"]
-        currentIndex = session.query(Card).join(Topic).join(Progress).filter(Topic.subject_id == subject_id).filter(Progress.user_id == user_id).count()
+    token = credentials.credentials
+    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
+    user_id = decoded["user_id"]
+    user = session.query(User).filter_by(id=user_id).first()
+    currentIndex = session.query(Card).join(Topic).join(Progress).filter(Topic.subject_id == subject_id).filter(Progress.user_id == user_id).count()
     cards = session.query(Card).join(Topic).filter(Topic.subject_id == subject_id).all()
     cards_list = []
     for card in cards:
         cards_list.append({"id":card.id,"Question":card.question,"Answer":card.answer})
     session.close()
-    return {"cards_list": cards_list,"currentIndex": currentIndex}
+    if not user.is_paid:
+        cards_list = cards_list[:10]
+    return {"cards_list": cards_list,"currentIndex": currentIndex, "is_paid": True}
 
 @app.post("/signup")
 def signup(request: SignupRequest):
@@ -149,4 +148,14 @@ def reshuffle_cards(subject_id: int, credentials: HTTPAuthorizationCredentials =
     session.commit()
     session.close()
     return {"message": "Deck restarted!"}
-#complete the reshuffle feature
+@app.post("/upgrade")
+def user_upgrade(credentials: HTTPAuthorizationCredentials = Depends(security)):
+    token = credentials.credentials
+    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
+    user_id = decoded["user_id"]
+    session = Session()
+    user = session.query(User).filter(User.id == user_id).first()
+    user.is_paid = True
+    session.add(user)
+    session.commit()
+    return {"message": "You're now a paid member!"}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="616">
+ <!-- Created with Image Occlusion Enhanced -->
+
+ <g>
+  <title>Labels</title>
+ </g>
+ <g>
+  <title>Masks</title>
+  <text style="cursor: move;" transform="matrix(1.3499996662139893,0,0,2.946348190307617,-12.26740391977728,-65.619236227285) " xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" id="e28fe1787336427e9abb14302777d9ed-ao-1" y="55.11107" x="177.77778" stroke-width="0" fill="#ffffff">State the excreted waste</text>
+  <rect id="e28fe1787336427e9abb14302777d9ed-ao-2" height="71.11111" width="251.11111" y="106.22218" x="715.55555" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="e28fe1787336427e9abb14302777d9ed-ao-3" height="75.55556" width="293.33333" y="292.88885" x="742.22222" stroke="#2D2D2D" fill="#FF7E7E" class="qshape"/>
+  <rect id="e28fe1787336427e9abb14302777d9ed-ao-4" height="97.77778" width="251.11111" y="443.99996" x="733.33333" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="e28fe1787336427e9abb14302777d9ed-ao-5" height="68.88889" width="275.55556" y="257.33329" x="66.66667" stroke="#2D2D2D" fill="#FFEBA2"/>
+ </g>
+</svg>

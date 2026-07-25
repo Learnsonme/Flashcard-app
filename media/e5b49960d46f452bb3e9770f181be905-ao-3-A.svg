@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="766">
+ <!-- Created with Image Occlusion Enhanced -->
+ <g>
+  <title>Labels</title>
+ </g>
+ <g>
+  <title>Masks</title>
+  <rect id="e5b49960d46f452bb3e9770f181be905-ao-1" height="47.22222" width="152.77778" y="239.55551" x="113.88889" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="e5b49960d46f452bb3e9770f181be905-ao-2" height="38.88889" width="188.88889" y="206.22218" x="855.55556" stroke="#2D2D2D" fill="#FFEBA2"/>
+  
+  <rect id="e5b49960d46f452bb3e9770f181be905-ao-4" height="61.11111" width="169.44444" y="461.77774" x="105.55556" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="e5b49960d46f452bb3e9770f181be905-ao-5" height="55.55556" width="213.88889" y="672.88885" x="83.33333" stroke="#2D2D2D" fill="#FFEBA2"/>
+ </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="524">
+ <!-- Created with Image Occlusion Enhanced -->
+ <g>
+  <title>Labels</title>
+ </g>
+ <g>
+  <title>Masks</title>
+  <rect id="f12afb9c94d74e468f6b6987e44c07cb-ao-1" height="83.01887" width="349.0566" y="13.73585" x="20.75472" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="f12afb9c94d74e468f6b6987e44c07cb-ao-2" height="115.09434" width="252.83019" y="392.98113" x="228.30189" stroke="#2D2D2D" fill="#FF7E7E" class="qshape"/>
+  <rect id="f12afb9c94d74e468f6b6987e44c07cb-ao-3" height="169.81132" width="335.84906" y="83.54717" x="632.07547" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="f12afb9c94d74e468f6b6987e44c07cb-ao-4" height="98.11321" width="422.64151" y="374.1132" x="562.26415" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <text style="cursor: move;" xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" id="f12afb9c94d74e468f6b6987e44c07cb-ao-5" y="366.56603" x="803.77359" stroke-width="0" fill="#000000">Name the stucure ?</text>
+ </g>
+</svg>

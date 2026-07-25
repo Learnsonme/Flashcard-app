@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="474" height="266">
+ <!-- Created with Image Occlusion Enhanced -->
+ <g>
+  <title>Labels</title>
+ </g>
+ <g>
+  <title>Masks</title>
+  <rect id="05cc60c0d03543b8a8c604060703b277-ao-1" height="18.09524" width="69.52381" y="126.38097" x="26.95235" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="05cc60c0d03543b8a8c604060703b277-ao-2" height="18.09524" width="84.76191" y="106.38097" x="139.33331" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="05cc60c0d03543b8a8c604060703b277-ao-3" height="18.09524" width="69.52381" y="91.14287" x="261.23808" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="05cc60c0d03543b8a8c604060703b277-ao-4" height="21.90476" width="64.76191" y="99.7143" x="385.04761" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="05cc60c0d03543b8a8c604060703b277-ao-5" height="20" width="74.28572" y="190.1905" x="25.99997" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="05cc60c0d03543b8a8c604060703b277-ao-6" height="21.90476" width="65.71429" y="184.47621" x="143.14284" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="05cc60c0d03543b8a8c604060703b277-ao-7" height="21.90476" width="74.28572" y="180.66669" x="270.76189" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="05cc60c0d03543b8a8c604060703b277-ao-8" height="20.95238" width="64.76191" y="182.57145" x="387.90475" stroke="#2D2D2D" fill="#FF7E7E" class="qshape"/>
+ </g>
+</svg>

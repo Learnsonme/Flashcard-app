@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="751" height="506">
+ <!-- Created with Image Occlusion Enhanced -->
+ <g>
+  <title>Labels</title>
+ </g>
+ <g>
+  <title>Masks</title>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-1" height="34.54546" width="129.09091" y="115.81821" x="12.63638" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-2" height="23.63636" width="85.45455" y="212.18185" x="27.18184" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-3" height="21.81818" width="61.81818" y="255.81822" x="38.09093" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-4" height="21.81818" width="50.90909" y="168.54548" x="61.72729" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-5" height="50.90909" width="94.54546" y="355.81822" x="45.36366" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-6" height="29.09091" width="61.81818" y="308.54549" x="41.72729" stroke="#2D2D2D" fill="#FFEBA2"/>
+  
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-8" height="25.45455" width="76.36364" y="212.18185" x="603.5455" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-9" height="25.45455" width="100" y="137.63639" x="585.36368" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <text xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" id="092df7c293684c3bbcbfc827a54d5953-ao-10" y="455.81822" x="218.09094" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">Choroid</text>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-11" height="27.27273" width="98.18182" y="432.18186" x="167.18184" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-12" height="23.63636" width="83.63637" y="41.27275" x="527.18186" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke="#2D2D2D" fill="#FFEBA2"/>
+  <rect id="092df7c293684c3bbcbfc827a54d5953-ao-13" height="43.63637" width="83.63637" y="286.72731" x="629.00004" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke="#2D2D2D" fill="#FFEBA2"/>
+ </g>
+</svg>

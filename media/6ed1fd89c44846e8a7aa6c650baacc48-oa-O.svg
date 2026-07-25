@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="1198">
+ <!-- Created with Image Occlusion Enhanced -->
+ <g>
+  <title>Labels</title>
+ </g>
+ <g>
+  <title>Masks</title>
+  <image xlink:href="images/logo.png" id="6ed1fd89c44846e8a7aa6c650baacc48-oa-1" height="48" width="48" y="584.49995" x="-235"/>
+  <g id="6ed1fd89c44846e8a7aa6c650baacc48-oa-2">
+   <rect height="142.5" width="230" y="149.49995" x="32.5" stroke="#2D2D2D" fill="#FFEBA2"/>
+   <text xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" y="211.99995" x="132.5" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">1</text>
+  </g>
+  <g id="6ed1fd89c44846e8a7aa6c650baacc48-oa-3">
+   <rect height="57.5" width="202.5" y="121.99995" x="417.5" stroke="#2D2D2D" fill="#FFEBA2"/>
+   <text xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" y="149.49995" x="525" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">2</text>
+  </g>
+  <g id="6ed1fd89c44846e8a7aa6c650baacc48-oa-4">
+   <rect height="107.5" width="272.5" y="449.49995" x="797.5" stroke="#2D2D2D" fill="#FFEBA2"/>
+   <text xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" y="509.49995" x="917.5" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">3</text>
+  </g>
+  <g id="6ed1fd89c44846e8a7aa6c650baacc48-oa-5">
+   <rect height="57.5" width="202.5" y="509.49995" x="497.5" stroke="#2D2D2D" fill="#FFEBA2"/>
+   <text xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" y="534.49995" x="595" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">4</text>
+  </g>
+  <g id="6ed1fd89c44846e8a7aa6c650baacc48-oa-6">
+   <rect height="130" width="222.5" y="291.99995" x="410" stroke="#2D2D2D" fill="#FFEBA2"/>
+   <text xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" y="356.99995" x="515" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">5</text>
+  </g>
+  <g id="6ed1fd89c44846e8a7aa6c650baacc48-oa-7">
+   <rect stroke="#2D2D2D" height="105" width="242.5" y="799.49996" x="265" fill="#FFEBA2"/>
+   <text xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" y="844.49995" x="370" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">9</text>
+  </g>
+  <g id="6ed1fd89c44846e8a7aa6c650baacc48-oa-8">
+   <rect height="80" width="200" y="801.99995" x="555" stroke="#2D2D2D" fill="#FFEBA2"/>
+   <text xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" y="836.99995" x="650" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">8</text>
+  </g>
+  <g id="6ed1fd89c44846e8a7aa6c650baacc48-oa-9">
+   <rect height="102.5" width="232.5" y="809.49995" x="842.5" stroke="#2D2D2D" fill="#FFEBA2"/>
+   <text xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" y="861.99995" x="965" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">6</text>
+  </g>
+  <g id="6ed1fd89c44846e8a7aa6c650baacc48-oa-10">
+   <rect height="70" width="172.5" y="1019.49995" x="525" stroke="#2D2D2D" fill="#FFEBA2"/>
+   <text transform="matrix(3.433332681655884,0,0,1,-1561.4161447397928,0) " xml:space="preserve" text-anchor="middle" font-family="'Arial', 'Helvetica LT Std', Arial, sans-serif" font-size="24" y="1059.49995" x="633.54369" stroke-linecap="null" stroke-linejoin="null" stroke-dasharray="null" stroke-width="0" fill="#000000">7</text>
+  </g>
+ </g>
+</svg>

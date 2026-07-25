@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, ForeignKey, Text, DateTime
+from sqlalchemy import Column, Integer, String, ForeignKey, Text, DateTime, Boolean, Float
 from sqlalchemy.orm import declarative_base
 import datetime
 from sqlalchemy import create_engine
@@ -28,6 +28,7 @@ class User(Base):
     id = Column(Integer,primary_key=True)
     email = Column(String)
     password_hash = Column(String)
+    is_paid = Column(Boolean, default=False)
 
 class Progress(Base):
     __tablename__ = "progress"
@@ -37,6 +38,9 @@ class Progress(Base):
     times_seen = Column(Integer)
     times_correct = Column(Integer)
     next_review_date = Column(DateTime)
+    ease_factor = Column(Float, default=2.5)
+    interval = Column(Integer, default=0)
+    repetition = Column(Integer, default=0)
 
 engine = create_engine("sqlite:///flashcards.db")
 

@@ -33,11 +33,12 @@ def import_subject(filename, subject_name):
                 print("Skipping bad line", row)
                 continue
             question, answer = row
-            if "io-wrapper" in question or "io-wrapper" in answer:
+            question = question.replace('src="', 'src="http://127.0.0.1:8000/media/')
+            answer = answer.replace('src="', 'src="http://127.0.0.1:8000/media/')
+            if "io-wrapper" in question or "io-wrapper" in answer or "Toggle Masks" in question or "Toggle Masks" in answer:
                 image_occlusion += 1
                 continue
-            good_cards.append((question, answer))
-
+            good_cards.append((question,answer))
     for question, answer in good_cards:
         card = Card(question=question,answer=answer, topic_id=topic.id)
         session.add(card)

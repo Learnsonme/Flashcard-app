@@ -211,23 +211,24 @@ body {
   margin-left: 5px;
   filter: brightness(0) invert(1);
 }
-#dashboard_page{
+#dashboard_page {
   background-color: #3C1654;
   font-size: 25px;
   text-align: center;
   font-family: sans-serif;
   margin: 0;
-  height: 100vh;
+  min-height: 100vh;   /* was: height: 100vh */
   width: 100%;
-  justify-content: center;
-  opacity: 0;
   display: none;
-  transition: opacity 0.3s ease;
-  pointer-events: none;
   flex-direction: column;
   align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
   color: whitesmoke;
+  padding-bottom: 40px;
 }
+
 #decks_page {
   opacity: 0;
   flex-direction: column;
@@ -236,22 +237,45 @@ body {
   transition:  300ms cubic-bezier(0.25, 1, 0.5, 1);
 }
 
+#upgrade_page {
+  opacity: 0;
+  justify-content: center;
+  align-items: center;
+}
+#upgrade_button {
+    
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 28px;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 99px;
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      outline: none;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
 #deckList {
   padding: 20px;
   border-radius: 11px;
   width: 90%;
-  height: 90vh;
   background-color: lavender;
   color: #3C1654;
   margin: 20px auto;
-  cursor: pointer;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
   font-size: 28px;
-  overflow: auto;
   box-sizing: border-box;
+
 }
 </style>
 </head>
@@ -276,15 +300,18 @@ body {
   <div id="Navlinks">
     <button id="Decks_button">Decks<img src="book-open.svg"></button>
     <button id="Dashboard_button">Dashboard<img src="home.svg"></button>
-    <button id="Setting_button">Settings<img src="settings.svg"></button>
+    <button id="Upgrade_button">Upgrade<img src="settings.svg"></button>
   </div>
 </div>
 <div id="dashboard_page">
-  <h2 id="greeting">hELLO</h2>
+  <h2 id="greeting">Hello</h2>
   <div id="deckList"></div>
 </div>
 </div>
-<div id="settings_page"></div>
+<div id="upgrade_page">
+  <div id="Upgrade_reason"></div>
+  <div id="upgrade_button" >Upgrade here!</div>
+</div>
 <div id="decks_page">
 <div id="subjects"></div>
 <div id="studyProgressTrack" style="background-color:#fff; border-radius:8px; height:12px; width:600px; margin:10px auto;">
@@ -326,17 +353,22 @@ const Decks_button = document.getElementById("Decks_button")
 const decks_page = document.getElementById("decks_page")
 const Dashboard_button = document.getElementById("Dashboard_button")
 const subjects = document.getElementById("subjects")
-const Setting_button = document.getElementById("Setting_button")
-const settings_page = document.getElementById("settings_page")
+const Upgrade_button = document.getElementById("Upgrade_button")
+const upgrade_page = document.getElementById("upgrade_page")
 
 Dashboard_button.addEventListener("click", function(e) {
+ if (!user_token) {
+    alert("Please log in to view your dashboard.");
+    return;
+  }
+  loadDashboard();
   loadDashboard(); 
   dashboard_page.style.opacity = "0";
   dashboard_page.style.pointerEvents = "none";
   
   dashboard_page.style.display = "flex";
   decks_page.style.display = "none";
-  settings_page.style.display = "none";  
+  upgrade_page.style.display = "none";  
   setTimeout(function () {
 
       dashboard_page.style.opacity = "1";
@@ -344,28 +376,36 @@ Dashboard_button.addEventListener("click", function(e) {
     }, 10);
 })
 Decks_button.addEventListener("click", function(e) {
+ if (!user_token) {
+    alert("Please log in to view the decks.");
+    return;
+  }
   decks_page.style.opacity = "0";
   decks_page.style.pointerEvents = "none";
 
   decks_page.style.display = "flex";
   dashboard_page.style.display = "none";
-  settings_page.style.display = "none";
+  upgrade_page.style.display = "none";
 
   setTimeout(function () {
       decks_page.style.opacity = "1";
       decks_page.style.pointerEvents = "auto";
     }, 20);
 })
-Setting_button.addEventListener("click", function(e) {
-    settings_page.style.opacity = "0";
-    settings_page.style.pointerEvents = "none";
+Upgrade_button.addEventListener("click", function(e) {
+   if (!user_token) {
+    alert("Please log in to upgrade your account.");
+    return;
+  }
+    upgrade_page.style.opacity = "0";
+    upgrade_page.style.pointerEvents = "none";
 
-  settings_page.style.display = "flex";
+  upgrade_page.style.display = "flex";
   dashboard_page.style.display = "none";
   decks_page.style.display = "none";
   setTimeout(function () {
-      settings_page.style.opacity = "1";
-      settings_page.style.pointerEvents = "auto";
+      upgrade_page.style.opacity = "1";
+      upgrade_page.style.pointerEvents = "auto";
     }, 10);
 })
 function main_page() {
@@ -524,77 +564,131 @@ function loadDashboard() {
           dashboard_page.style.pointerEvents = "auto";
         });}
 const Restart_button = document.createElement("button")
-
-Object.assign(Restart_button.style, {
-  background: 'linear-gradient(135deg, #4f46e5, #06b6d4)', // Sleek modern gradient
-  color: '#ffffff',
-  border: 'none',
-  borderRadius: '8px',
+  Object.assign(Restart_button.style, {
+    background: 'linear-gradient(135deg, #4f46e5, #06b6d4)', // Sleek modern gradient
+    color: '#ffffff',
+    border: 'none',
+    borderRadius: '8px',
+    
+    fontSize: '16px',
+    fontWeight: '600',
+    fontFamily: 'sans-serif',
+    
+    padding: '12px 24px',
+    cursor: 'pointer',
+    outline: 'none',
+    
+    // Visual FX (Shadows & Smooth Transitions)
+    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
+    transition: 'transform 0.2s ease, box-shadow 0.2s ease',
+  });
   
-  fontSize: '16px',
-  fontWeight: '600',
-  fontFamily: 'sans-serif',
+  Restart_button.addEventListener('mouseenter', () => {
+    Restart_button.style.transform = 'translateY(-2px)';
+    Restart_button.style.boxShadow = '0 6px 16px rgba(0, 0, 0, 0.2)';
+  });
   
-  padding: '12px 24px',
-  cursor: 'pointer',
-  outline: 'none',
-  
-  // Visual FX (Shadows & Smooth Transitions)
-  boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
-  transition: 'transform 0.2s ease, box-shadow 0.2s ease',
-});
-
-
-Restart_button.addEventListener('mouseenter', () => {
-  Restart_button.style.transform = 'translateY(-2px)';
-  Restart_button.style.boxShadow = '0 6px 16px rgba(0, 0, 0, 0.2)';
-});
-
-Restart_button.addEventListener('mouseleave', () => {
-  Restart_button.style.transform = 'translateY(0)';
-  Restart_button.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
-});
-Restart_button.textContent = "Restart deck"
-Restart_button.addEventListener("click", function(e){
-fetch(`http://127.0.0.1:8000/restart/${current_subject}`, {
-  method: "POST",
-  headers: {"Authorization": `Bearer ${user_token}`},
-  body: JSON.stringify({subject_id: current_subject})
-})
-.then(response => response.json())
-.then(data => {
-  currentIndex = 0;
-  showCard();
-})
-
-})
-decks_page.appendChild(Restart_button)
-fetch("http://127.0.0.1:8000/subjects")
+  Restart_button.addEventListener('mouseleave', () => {
+    Restart_button.style.transform = 'translateY(0)';
+    Restart_button.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
+  });
+  Restart_button.textContent = "Restart deck"
+  Restart_button.addEventListener("click", function(e){
+    fetch(`http://127.0.0.1:8000/restart/${current_subject}`, {
+      method: "POST",
+      headers: {"Authorization": `Bearer ${user_token}`},
+      body: JSON.stringify({subject_id: current_subject})
+    })
+    .then(response => response.json())
+    .then(data => {
+      currentIndex = 0;
+      showCard();
+    })
+    
+  })
+  decks_page.appendChild(Restart_button)
+  fetch("http://127.0.0.1:8000/subjects")
   .then(response => response.json())
   .then(data => {
     const Container = document.getElementById("subjects");
-
+    
     data.forEach(subject => {
       const button = document.createElement("button");
       button.textContent = subject.name;
-
+      
       button.addEventListener("click", function (e) {
         current_subject = subject.id;
         fetch(`http://127.0.0.1:8000/cards/${subject.id}`,{
-        method: "POST",
-        headers: {"Authorization": `Bearer ${user_token}`}})
+          method: "POST",
+          headers: {"Authorization": `Bearer ${user_token}`}})
           .then(response => response.json())
           .then(cardsData => {
             currentIndex = cardsData.currentIndex;
             currentCards = cardsData.cards_list;
             showCard();
           });
+        });
+        
+        Container.appendChild(button);
       });
-
-      Container.appendChild(button);
     });
-  });
+    
+const upgrade_button = document.getElementById("upgrade_button")
+  upgrade_button.addEventListener("click", function(e) {
+     fetch("http://127.0.0.1:8000/upgrade", {
+      method: "POST",
+      headers: {"Authorization" : `Bearer ${user_token}`}})   
+    .then(response => response.json())
+    .then(data => {
+    function successful_upgrade() {
+      const style = document.createElement('style');
+      style.textContent = `
+        .mini-popup {
+          position: fixed;
+          bottom: 20px;
+          right: 20px;
+          background: #ffffff;
+          border-radius: 8px;
+          padding: 12px 16px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          font-family: Arial, sans-serif;
+          font-size: 14px;
+          z-index: 9999;
+          border-left: 4px solid #28a745;
+        }
+        .mini-popup .close-btn {
+          background: none;
+          border: none;
+          font-size: 16px;
+          cursor: pointer;
+          color: #888;
+          margin-left: 8px;
+        }
+        .mini-popup .close-btn:hover {
+          color: #000;
+        }
+      `;
+      document.head.appendChild(style);
 
+      const popup = document.createElement('div');
+      popup.className = 'mini-popup';
+      popup.innerHTML = `
+        <span>✅ ${data.message}</span>
+        <button class="close-btn">&times;</button>
+      `;
+
+      upgrade_page.appendChild(popup);
+
+      popup.querySelector('.close-btn').addEventListener('click', () => {
+        popup.remove();
+      });}
+    successful_upgrade();
+    }
+    )
+  })
 const loginButton = document.getElementById("loginButton");
 const email = document.getElementById("email_user");
 const password = document.getElementById("password_user");
