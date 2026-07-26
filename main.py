@@ -1,6 +1,7 @@
 from fastapi import FastAPI
-from models import Subject , engine, Card, Topic, User, Progress
+from models import Subject, engine, Card, Topic, User, Progress, Base
 from sqlalchemy.orm import sessionmaker
+from sqlalchemy import text
 from pydantic import BaseModel
 from passlib.context import CryptContext
 from jose import jwt
@@ -12,6 +13,17 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 app = FastAPI()
 app.mount("/media", StaticFiles(directory="media"), name="media")
+
+Base.metadata.create_all(engine)
+
+def ensure_progress_columns():
+    with engine.connect() as conn:
+        result = conn.execute(text("PRAGMA table_info(progress)"))
+        column_names = [row[1] for row in result.fetchall()]
+        if "is_correct" not in column_names:
+            conn.execute(text("ALTER TABLE progress ADD COLUMN is_correct BOOLEAN DEFAULT 0"))
+
+ensure_progress_columns()
 
 app.add_middleware(
     CORSMiddleware,
@@ -104,13 +116,16 @@ def progress_tracking(request: ProgressRequest, credentials: HTTPAuthorizationCr
     card_exist = session.query(Progress).filter_by(card_id=request.card_id, user_id=user_id).first()
     if card_exist == None:
         if request.correct:
-            session.add(Progress(user_id=user_id, card_id=request.card_id, times_seen= +1, times_correct= +1))
+            session.add(Progress(user_id=user_id, card_id=request.card_id, times_seen=1, times_correct=1, is_correct=True))
         else:
-            session.add(Progress(user_id=user_id, card_id=request.card_id, times_seen= +1, times_correct=0))
+            session.add(Progress(user_id=user_id, card_id=request.card_id, times_seen=1, times_correct=0, is_correct=False))
     else:
         card_exist.times_seen += 1
         if request.correct:
             card_exist.times_correct += 1
+            card_exist.is_correct = True
+        else:
+            card_exist.is_correct = False
         session.add(card_exist)
     session.commit()
     session.close()
@@ -129,9 +144,26 @@ def subject_completion(credentials: HTTPAuthorizationCredentials = Depends(secur
         total_completed_cards = session.query(Progress).join(Card).join(Topic).filter(
         Topic.subject_id == subject.id,
         Progress.user_id == user_id).count()
-        progress_report.append({"subject": subject.name, "seen": total_completed_cards, "total": total_cards})
+        total_mistakes = session.query(Progress).join(Card).join(Topic).filter(
+        Topic.subject_id == subject.id,
+        Progress.user_id == user_id,
+        Progress.is_correct == False).count()
+        progress_report.append({"id": subject.id, "subject": subject.name, "seen": total_completed_cards, "total": total_cards, "mistakes": total_mistakes})
     user = session.query(User).filter(User.id == user_id).first()
     return {"email": user.email, "progress": progress_report}
+@app.get("/redo/{subject_id}")
+def get_redo_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = Depends(security)):
+    token = credentials.credentials
+    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
+    user_id = decoded["user_id"]
+    session = Session()
+    wrong_cards = session.query(Card).join(Topic).join(Progress, Progress.card_id == Card.id).filter(
+        Topic.subject_id == subject_id,
+        Progress.user_id == user_id,
+        Progress.is_correct == False).all()
+    cards_list = [{"id": card.id, "Question": card.question, "Answer": card.answer} for card in wrong_cards]
+    session.close()
+    return {"cards_list": cards_list}
 @app.post("/restart/{subject_id}")
 def reshuffle_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = Depends(security)):
     token = credentials.credentials

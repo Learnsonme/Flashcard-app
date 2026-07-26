@@ -35,6 +35,38 @@ body {
   outline: 2px solid white;
 }
 
+#studyArea {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.score-counter-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.score-counter {
+  background-color: #ffffff;
+  color: #2e7d32;
+  border-radius: 11px;
+  padding: 14px 18px;
+  font-size: 18px;
+  font-weight: 700;
+  min-width: 120px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.score-counter.incorrect {
+  color: #c62828;
+}
+
 .flashcard {
   padding: 20px;
   border-radius: 11px;
@@ -188,7 +220,7 @@ body {
 }
 
 #navbar {
-  display: flex;
+  display: none;
   justify-content: space-between;
   align-items: center;
   padding: 15px 30px;
@@ -317,7 +349,13 @@ body {
 <div id="studyProgressTrack" style="background-color:#fff; border-radius:8px; height:12px; width:600px; margin:10px auto;">
   <div id="studyProgressFill" style="background-color:#8a41b8; height:100%; border-radius:8px; width:0%;"></div>
 </div>
-<div id="singleCard" class="flashcard" style="display: none;"></div>
+<div id="studyArea">
+  <div class="score-counter-row">
+    <div id="incorrectCounter" class="score-counter incorrect">Incorrect: 0</div>
+    <div id="correctCounter" class="score-counter">Correct: 0</div>
+  </div>
+  <div id="singleCard" class="flashcard" style="display: none;"></div>
+</div>
 </div>
 <div id="overlay">
   <div id="modal-box">
@@ -344,9 +382,51 @@ let current_subject = null;
 let currentCards = [];
 let currentIndex = 0;
 let user_token = null;
+let correctCount = 0;
+let incorrectCount = 0;
+let singleCard = document.getElementById("singleCard");
 
 login_signup_button();
 main_page();
+
+function showLoginModal(message = "") {
+  const overlay = document.getElementById("overlay");
+  const login_page = document.getElementById("login_page");
+  const signup_page = document.getElementById("signup_page");
+  const loginError = document.getElementById("loginError");
+
+  login_page.style.display = "flex";
+  signup_page.style.display = "none";
+  loginError.textContent = message;
+
+  overlay.style.display = "flex";
+  void overlay.offsetWidth;
+  overlay.style.opacity = "1";
+  overlay.style.pointerEvents = "auto";
+}
+
+function renderSettingsAccess() {
+  const upgradeReason = document.getElementById("Upgrade_reason");
+  const upgradeCta = document.getElementById("upgrade_button");
+
+  if (!user_token) {
+    upgradeReason.innerHTML = `
+      <p style="color:white; margin-bottom:12px;">Please sign in to access upgrades.</p>
+      <button id="settingsLoginButton" style="padding:10px 18px; border:none; border-radius:8px; background:#8a41b8; color:white; cursor:pointer;">Sign in</button>
+    `;
+    upgradeCta.style.display = "none";
+
+    const settingsLoginButton = document.getElementById("settingsLoginButton");
+    if (settingsLoginButton) {
+      settingsLoginButton.addEventListener("click", function (e) {
+        showLoginModal("Please sign in to continue.");
+      });
+    }
+  } else {
+    upgradeReason.innerHTML = "";
+    upgradeCta.style.display = "inline-flex";
+  }
+}
 
 const dashboard_page = document.getElementById("dashboard_page")
 const Decks_button = document.getElementById("Decks_button")
@@ -355,10 +435,10 @@ const Dashboard_button = document.getElementById("Dashboard_button")
 const subjects = document.getElementById("subjects")
 const Upgrade_button = document.getElementById("Upgrade_button")
 const upgrade_page = document.getElementById("upgrade_page")
-
+const studyArea = document.getElementById("studyArea")
 Dashboard_button.addEventListener("click", function(e) {
  if (!user_token) {
-    alert("Please log in to view your dashboard.");
+    showLoginModal("Please sign in to view your dashboard.");
     return;
   }
   loadDashboard();
@@ -369,6 +449,7 @@ Dashboard_button.addEventListener("click", function(e) {
   dashboard_page.style.display = "flex";
   decks_page.style.display = "none";
   upgrade_page.style.display = "none";  
+  studyArea.style.display = "none";
   setTimeout(function () {
 
       dashboard_page.style.opacity = "1";
@@ -377,7 +458,7 @@ Dashboard_button.addEventListener("click", function(e) {
 })
 Decks_button.addEventListener("click", function(e) {
  if (!user_token) {
-    alert("Please log in to view the decks.");
+    showLoginModal("Please sign in to view the decks.");
     return;
   }
   decks_page.style.opacity = "0";
@@ -386,27 +467,43 @@ Decks_button.addEventListener("click", function(e) {
   decks_page.style.display = "flex";
   dashboard_page.style.display = "none";
   upgrade_page.style.display = "none";
-
+  subjects.style.display = "flex";
+  if (typeof Restart_button !== 'undefined') {
+    Restart_button.style.display = 'inline-flex';
+  }
+  studyArea.style.display = "flex";
   setTimeout(function () {
       decks_page.style.opacity = "1";
       decks_page.style.pointerEvents = "auto";
     }, 20);
 })
 Upgrade_button.addEventListener("click", function(e) {
-   if (!user_token) {
-    alert("Please log in to upgrade your account.");
-    return;
-  }
+  if (!user_token) {
+    renderSettingsAccess();
     upgrade_page.style.opacity = "0";
     upgrade_page.style.pointerEvents = "none";
+
+    upgrade_page.style.display = "flex";
+    dashboard_page.style.display = "none";
+    decks_page.style.display = "none";
+    studyArea.style.display = "none";
+    setTimeout(function () {
+      upgrade_page.style.opacity = "1";
+      upgrade_page.style.pointerEvents = "auto";
+    }, 10);
+    return;
+  }
+
+  upgrade_page.style.opacity = "0";
+  upgrade_page.style.pointerEvents = "none";
 
   upgrade_page.style.display = "flex";
   dashboard_page.style.display = "none";
   decks_page.style.display = "none";
   setTimeout(function () {
-      upgrade_page.style.opacity = "1";
-      upgrade_page.style.pointerEvents = "auto";
-    }, 10);
+    upgrade_page.style.opacity = "1";
+    upgrade_page.style.pointerEvents = "auto";
+  }, 10);
 })
 function main_page() {
 
@@ -415,12 +512,15 @@ function main_page() {
   const overlay = document.getElementById("overlay");
 
   start_button.addEventListener("click", function (e) {
+    const navbar = document.getElementById("navbar");
+
     landing_page.style.opacity = "0";
     landing_page.style.pointerEvents = "none";
     setTimeout(function () {
       landing_page.style.display = "none";
     }, 300);
 
+    navbar.style.display = "flex";
     overlay.style.display = "flex";
     // force a reflow so the opacity transition actually plays
     void overlay.offsetWidth;
@@ -456,10 +556,34 @@ function login_signup_button() {
   });
 }
 
+function updateScoreCounters() {
+  const studyArea = document.getElementById("studyArea");
+  const correctCounter = document.getElementById("correctCounter");
+  const incorrectCounter = document.getElementById("incorrectCounter");
+
+  if (studyArea) {
+    studyArea.style.display = currentCards.length > 0 ? "flex" : "none";
+  }
+
+  if (correctCounter) {
+    correctCounter.textContent = `Correct: ${correctCount}`;
+  }
+
+  if (incorrectCounter) {
+    incorrectCounter.textContent = `Incorrect: ${incorrectCount}`;
+  }
+}
+
 function showCard() {
   updateStudyProgress();
-  const card = currentCards[currentIndex];
+  updateScoreCounters();
   const singleCard = document.getElementById("singleCard");
+
+  if (currentCards.length === 0) {
+    singleCard.style.display = "flex";
+    singleCard.innerHTML = "<h1>✅ Good job — no mistakes to redo!</h1>";
+    return;
+  }
 
   if (currentIndex >= currentCards.length) {
     singleCard.style.display = "flex";
@@ -467,11 +591,12 @@ function showCard() {
     return;
   }
 
+  const card = currentCards[currentIndex];
   singleCard.style.display = "flex";
   singleCard.innerHTML = `<div class="flashcard-content">${card.Question}</div>`;
   MathJax.typesetPromise();
 
-  singleCard.addEventListener("click", function (e) {
+  const onClick = function () {
     singleCard.innerHTML = `<div class="flashcard-content">${card.Answer}</div>`;
     MathJax.typesetPromise();
 
@@ -483,6 +608,8 @@ function showCard() {
     correct_button.textContent = "Correct";
     correct_button.addEventListener("click", function (e) {
       e.stopPropagation();
+      correctCount += 1;
+      updateScoreCounters();
       fetch("http://127.0.0.1:8000/progress", {
         method: "POST",
         headers: {
@@ -503,6 +630,8 @@ function showCard() {
     wrong_button.textContent = "Incorrect";
     wrong_button.addEventListener("click", function (e) {
       e.stopPropagation();
+      incorrectCount += 1;
+      updateScoreCounters();
       fetch("http://127.0.0.1:8000/progress", {
         method: "POST",
         headers: {
@@ -519,8 +648,34 @@ function showCard() {
     buttonRow.appendChild(wrong_button);
 
     singleCard.appendChild(buttonRow);
-  });
+  };
+
+  singleCard.addEventListener("click", onClick, { once: true });
 }
+function startRedoSession(subjectId) {
+  current_subject = subjectId;
+  correctCount = 0;
+  incorrectCount = 0;
+  updateScoreCounters();
+  fetch(`http://127.0.0.1:8000/redo/${subjectId}`, {
+    method: "GET",
+    headers: { "Authorization": `Bearer ${user_token}` }
+  })
+    .then(response => response.json())
+    .then(cardsData => {
+      currentIndex = 0;
+      currentCards = cardsData.cards_list;
+      showCard();
+      decks_page.style.display = "flex";
+      dashboard_page.style.display = "none";
+      upgrade_page.style.display = "none";
+      subjects.style.display = "none";
+      if (typeof Restart_button !== 'undefined') {
+        Restart_button.style.display = 'none';
+      }
+    });
+}
+
 function loadDashboard() {
         fetch("http://127.0.0.1:8000/dashboard", {
           method: "GET",
@@ -536,7 +691,7 @@ function loadDashboard() {
            overview.innerHTML = 
            `<h3>${subject.subject}</h3>
            <p>${subject.seen} out of ${subject.total}</p>
-           `
+           <p>Mistakes: ${subject.mistakes}</p>`
            const progresstrack = document.createElement("div");
            const progressfill = document.createElement("div");
            // For the progress track
@@ -551,10 +706,28 @@ function loadDashboard() {
            progressfill.style.backgroundColor = '#8a41b8';
            progressfill.style.height = '100%';
            progressfill.style.borderRadius = '8px'; 
-           let percentage = (subject.seen / subject.total) * 100;
+           let percentage = (subject.total > 0 ? (subject.seen / subject.total) * 100 : 0);
            progressfill.style.width = `${percentage}%`;
            progresstrack.appendChild(progressfill);
            overview.appendChild(progresstrack);
+
+           const redoButton = document.createElement('button');
+           redoButton.textContent = 'Redo mistakes';
+           Object.assign(redoButton.style, {
+             backgroundColor: '#d32f2f',
+             color: '#fff',
+             border: 'none',
+             borderRadius: '8px',
+             padding: '10px 16px',
+             cursor: 'pointer',
+             marginTop: '12px',
+             fontSize: '15px'
+           });
+           redoButton.addEventListener('click', function () {
+             startRedoSession(subject.id);
+           });
+           overview.appendChild(redoButton);
+
            deckList.appendChild(overview);
 
           });
@@ -602,6 +775,9 @@ const Restart_button = document.createElement("button")
     .then(response => response.json())
     .then(data => {
       currentIndex = 0;
+      correctCount = 0;
+      incorrectCount = 0;
+      updateScoreCounters();
       showCard();
     })
     
@@ -618,6 +794,9 @@ const Restart_button = document.createElement("button")
       
       button.addEventListener("click", function (e) {
         current_subject = subject.id;
+        correctCount = 0;
+        incorrectCount = 0;
+        updateScoreCounters();
         fetch(`http://127.0.0.1:8000/cards/${subject.id}`,{
           method: "POST",
           headers: {"Authorization": `Bearer ${user_token}`}})
@@ -697,6 +876,8 @@ const overlayEl = document.getElementById("overlay");
 const navbar = document.getElementById("navbar");
 const subjectsDiv = document.getElementById("subjects");
 
+renderSettingsAccess();
+
 loginButton.addEventListener("click", function (e) {
   loginError.textContent = "";
   fetch("http://127.0.0.1:8000/login", {
@@ -708,6 +889,7 @@ loginButton.addEventListener("click", function (e) {
     .then(data => {
       if (data.token) {
         user_token = data.token;
+        renderSettingsAccess();
         loadDashboard();
         // close the modal
         overlayEl.style.opacity = "0";
