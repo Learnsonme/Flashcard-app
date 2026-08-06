@@ -378,6 +378,7 @@ body {
 </div>
 
 <script>
+let redoFlag = false
 let current_subject = null;
 let currentCards = [];
 let currentIndex = 0;
@@ -581,13 +582,66 @@ function showCard() {
 
   if (currentCards.length === 0) {
     singleCard.style.display = "flex";
+    studyArea.style.display="flex";
     singleCard.innerHTML = "<h1>✅ Good job — no mistakes to redo!</h1>";
+        if (redoFlag) {
+      const back_button = document.createElement("button")
+      back_button.textContent = "Back to Dashboard"
+      back_button.addEventListener("click", function(e){
+        Dashboard_button.click()
+      })
+      Object.assign(back_button.style, {
+    background: 'linear-gradient(135deg, #4f46e5, #06b6d4)', // Sleek modern gradient
+    color: '#ffffff',
+    border: 'none',
+    borderRadius: '8px',
+    
+    fontSize: '16px',
+    fontWeight: '600',
+    fontFamily: 'sans-serif',
+    
+    padding: '12px 24px',
+    cursor: 'pointer',
+    outline: 'none',
+    
+    // Visual FX (Shadows & Smooth Transitions)
+    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
+    transition: 'transform 0.2s ease, box-shadow 0.2s ease',
+  });
+      singleCard.appendChild(back_button)
+    }
     return;
   }
-
+  
   if (currentIndex >= currentCards.length) {
     singleCard.style.display = "flex";
     singleCard.innerHTML = "<h1>🎉 You've finished this deck!</h1>";
+    if (redoFlag) {
+      const back_button = document.createElement("button")
+      back_button.textContent = "Back to Dashboard"
+      back_button.addEventListener("click", function(e){
+        Dashboard_button.click()
+      })
+      Object.assign(back_button.style, {
+    background: 'linear-gradient(135deg, #4f46e5, #06b6d4)', // Sleek modern gradient
+    color: '#ffffff',
+    border: 'none',
+    borderRadius: '8px',
+    
+    fontSize: '16px',
+    fontWeight: '600',
+    fontFamily: 'sans-serif',
+    
+    padding: '12px 24px',
+    cursor: 'pointer',
+    outline: 'none',
+    
+    // Visual FX (Shadows & Smooth Transitions)
+    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
+    transition: 'transform 0.2s ease, box-shadow 0.2s ease',
+  });
+      singleCard.appendChild(back_button)
+    }
     return;
   }
 
@@ -653,6 +707,7 @@ function showCard() {
   singleCard.addEventListener("click", onClick, { once: true });
 }
 function startRedoSession(subjectId) {
+  redoFlag = true;
   current_subject = subjectId;
   correctCount = 0;
   incorrectCount = 0;
@@ -669,7 +724,13 @@ function startRedoSession(subjectId) {
       decks_page.style.display = "flex";
       dashboard_page.style.display = "none";
       upgrade_page.style.display = "none";
+
       subjects.style.display = "none";
+       setTimeout(function () {
+
+      decks_page.style.opacity = "1";
+      decks_page.style.pointerEvents = "auto";
+    }, 10);
       if (typeof Restart_button !== 'undefined') {
         Restart_button.style.display = 'none';
       }
@@ -794,6 +855,7 @@ const Restart_button = document.createElement("button")
       
       button.addEventListener("click", function (e) {
         current_subject = subject.id;
+        redoFlag = false
         correctCount = 0;
         incorrectCount = 0;
         updateScoreCounters();
