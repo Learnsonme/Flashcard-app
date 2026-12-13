@@ -109,89 +109,6 @@ body {
   cursor: pointer;
 }
 
-#overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.7);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s ease;
-}
-
-#modal-box {
-  background-color: #2a0f42;
-  padding: 30px;
-  border-radius: 12px;
-  width: 350px;
-  position: relative;
-}
-
-#close_button {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  background: none;
-  border: none;
-  color: white;
-  font-size: 20px;
-  cursor: pointer;
-}
-
-#login_page {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  color: white;
-}
-#signup_page {
-  display: none;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  color: white;
-}
-
-#login_page input, #signup_page input {
-  width: 80%;
-  padding: 10px;
-  border-radius: 6px;
-  border: none;
-  font-size: 16px;
-}
-
-#login_page button, #signup_page button {
-  width: 85%;
-  padding: 10px;
-  border-radius: 8px;
-  border: none;
-  font-size: 15px;
-  cursor: pointer;
-}
-
-#loginButton, #signupButton {
-  background-color: #8a41b8;
-  color: white;
-}
-
-#signup, #login {
-  background: none;
-  color: #d5adee;
-  text-decoration: underline;
-}
-
-#loginError, #signupMessage {
-  color: #ff8080;
-  font-size: 14px;
-  min-height: 18px;
-}
-
 #landing_page {
   color: aliceblue;
   background: #d5adee;
@@ -269,32 +186,6 @@ body {
   transition:  300ms cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-#upgrade_page {
-  opacity: 0;
-  justify-content: center;
-  align-items: center;
-}
-#upgrade_button {
-    
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 12px 28px;
-      font-size: 15px;
-      font-weight: 500;
-      letter-spacing: 0.5px;
-      color: #ffffff;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 99px;
-      cursor: pointer;
-      backdrop-filter: blur(10px);
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-      outline: none;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-    }
 #deckList {
   padding: 20px;
   border-radius: 11px;
@@ -332,17 +223,12 @@ body {
   <div id="Navlinks">
     <button id="Decks_button">Decks<img src="media/book-open.svg"></button>
     <button id="Dashboard_button">Dashboard<img src="media/home.svg"></button>
-    <button id="Upgrade_button">Upgrade<img src="media/settings.svg"></button>
   </div>
 </div>
 <div id="dashboard_page">
   <h2 id="greeting">Hello</h2>
   <div id="deckList"></div>
 </div>
-</div>
-<div id="upgrade_page">
-  <div id="Upgrade_reason"></div>
-  <div id="upgrade_button" >Upgrade here!</div>
 </div>
 <div id="decks_page">
 <div id="subjects"></div>
@@ -357,99 +243,30 @@ body {
   <div id="singleCard" class="flashcard" style="display: none;"></div>
 </div>
 </div>
-<div id="overlay">
-  <div id="modal-box">
-    <button id="close_button">X</button>
-    <div id="login_page">
-      <input type="email" id="email_user" placeholder="Email">
-      <input type="password" id="password_user" placeholder="Password">
-      <div id="loginError"></div>
-      <button id="loginButton">Login</button>
-      <button id="signup">Don't have an account? Sign up here</button>
-    </div>
-    <div id="signup_page">
-      <input type="email" id="email_user_signup" placeholder="Email">
-      <input type="password" id="password_user_signup" placeholder="Password">
-      <div id="signupMessage"></div>
-      <button id="signupButton">Signup</button>
-      <button id="login">Have an account? Login here</button>
-    </div>
-  </div>
-</div>
-
 <script>
 let redoFlag = false
 let current_subject = null;
 let currentCards = [];
 let currentIndex = 0;
-let user_token = null;
 let correctCount = 0;
 let incorrectCount = 0;
 let singleCard = document.getElementById("singleCard");
 
-login_signup_button();
 main_page();
-
-function showLoginModal(message = "") {
-  const overlay = document.getElementById("overlay");
-  const login_page = document.getElementById("login_page");
-  const signup_page = document.getElementById("signup_page");
-  const loginError = document.getElementById("loginError");
-
-  login_page.style.display = "flex";
-  signup_page.style.display = "none";
-  loginError.textContent = message;
-
-  overlay.style.display = "flex";
-  void overlay.offsetWidth;
-  overlay.style.opacity = "1";
-  overlay.style.pointerEvents = "auto";
-}
-
-function renderSettingsAccess() {
-  const upgradeReason = document.getElementById("Upgrade_reason");
-  const upgradeCta = document.getElementById("upgrade_button");
-
-  if (!user_token) {
-    upgradeReason.innerHTML = `
-      <p style="color:white; margin-bottom:12px;">Please sign in to access upgrades.</p>
-      <button id="settingsLoginButton" style="padding:10px 18px; border:none; border-radius:8px; background:#8a41b8; color:white; cursor:pointer;">Sign in</button>
-    `;
-    upgradeCta.style.display = "none";
-
-    const settingsLoginButton = document.getElementById("settingsLoginButton");
-    if (settingsLoginButton) {
-      settingsLoginButton.addEventListener("click", function (e) {
-        showLoginModal("Please sign in to continue.");
-      });
-    }
-  } else {
-    upgradeReason.innerHTML = "";
-    upgradeCta.style.display = "inline-flex";
-  }
-}
 
 const dashboard_page = document.getElementById("dashboard_page")
 const Decks_button = document.getElementById("Decks_button")
 const decks_page = document.getElementById("decks_page")
 const Dashboard_button = document.getElementById("Dashboard_button")
 const subjects = document.getElementById("subjects")
-const Upgrade_button = document.getElementById("Upgrade_button")
-const upgrade_page = document.getElementById("upgrade_page")
 const studyArea = document.getElementById("studyArea")
 Dashboard_button.addEventListener("click", function(e) {
- if (!user_token) {
-    showLoginModal("Please sign in to view your dashboard.");
-    return;
-  }
   loadDashboard();
-  loadDashboard(); 
   dashboard_page.style.opacity = "0";
   dashboard_page.style.pointerEvents = "none";
   
   dashboard_page.style.display = "flex";
   decks_page.style.display = "none";
-  upgrade_page.style.display = "none";  
   studyArea.style.display = "none";
   setTimeout(function () {
 
@@ -458,16 +275,11 @@ Dashboard_button.addEventListener("click", function(e) {
     }, 10);
 })
 Decks_button.addEventListener("click", function(e) {
- if (!user_token) {
-    showLoginModal("Please sign in to view the decks.");
-    return;
-  }
   decks_page.style.opacity = "0";
   decks_page.style.pointerEvents = "none";
 
   decks_page.style.display = "flex";
   dashboard_page.style.display = "none";
-  upgrade_page.style.display = "none";
   subjects.style.display = "flex";
   if (typeof Restart_button !== 'undefined') {
     Restart_button.style.display = 'inline-flex';
@@ -478,40 +290,10 @@ Decks_button.addEventListener("click", function(e) {
       decks_page.style.pointerEvents = "auto";
     }, 20);
 })
-Upgrade_button.addEventListener("click", function(e) {
-  if (!user_token) {
-    renderSettingsAccess();
-    upgrade_page.style.opacity = "0";
-    upgrade_page.style.pointerEvents = "none";
-
-    upgrade_page.style.display = "flex";
-    dashboard_page.style.display = "none";
-    decks_page.style.display = "none";
-    studyArea.style.display = "none";
-    setTimeout(function () {
-      upgrade_page.style.opacity = "1";
-      upgrade_page.style.pointerEvents = "auto";
-    }, 10);
-    return;
-  }
-
-  upgrade_page.style.opacity = "0";
-  upgrade_page.style.pointerEvents = "none";
-
-  upgrade_page.style.display = "flex";
-  dashboard_page.style.display = "none";
-  decks_page.style.display = "none";
-  setTimeout(function () {
-    upgrade_page.style.opacity = "1";
-    upgrade_page.style.pointerEvents = "auto";
-  }, 10);
-})
 function main_page() {
 
   const start_button = document.getElementById("started_upon");
   const landing_page = document.getElementById("landing_page");
-  const overlay = document.getElementById("overlay");
-
   start_button.addEventListener("click", function (e) {
     const navbar = document.getElementById("navbar");
 
@@ -522,38 +304,7 @@ function main_page() {
     }, 300);
 
     navbar.style.display = "flex";
-    overlay.style.display = "flex";
-    // force a reflow so the opacity transition actually plays
-    void overlay.offsetWidth;
-    overlay.style.opacity = "1";
-    overlay.style.pointerEvents = "auto";
-  });
-}
-
-function login_signup_button() {
-  const overlay = document.getElementById("overlay");
-  const signup_button = document.getElementById("signup");
-  const login_button = document.getElementById("login");
-  const login_page = document.getElementById("login_page");
-  const signup_page = document.getElementById("signup_page");
-  const close_button = document.getElementById("close_button");
-
-  signup_button.addEventListener("click", function (e) {
-    login_page.style.display = "none";
-    signup_page.style.display = "flex";
-  });
-
-  login_button.addEventListener("click", function (e) {
-    signup_page.style.display = "none";
-    login_page.style.display = "flex";
-  });
-
-  close_button.addEventListener("click", function (e) {
-    overlay.style.opacity = "0";
-    overlay.style.pointerEvents = "none";
-    setTimeout(function () {
-      overlay.style.display = "none";
-    }, 300);
+    Dashboard_button.click();
   });
 }
 
@@ -667,8 +418,7 @@ function showCard() {
       fetch("http://127.0.0.1:8000/progress", {
         method: "POST",
         headers: {
-          "Content-Type": "application/json",
-          "Authorization": `Bearer ${user_token}`
+          "Content-Type": "application/json"
         },
         body: JSON.stringify({ card_id: card.id, correct: true })
       })
@@ -689,8 +439,7 @@ function showCard() {
       fetch("http://127.0.0.1:8000/progress", {
         method: "POST",
         headers: {
-          "Content-Type": "application/json",
-          "Authorization": `Bearer ${user_token}`
+          "Content-Type": "application/json"
         },
         body: JSON.stringify({ card_id: card.id, correct: false })
       })
@@ -713,8 +462,7 @@ function startRedoSession(subjectId) {
   incorrectCount = 0;
   updateScoreCounters();
   fetch(`http://127.0.0.1:8000/redo/${subjectId}`, {
-    method: "GET",
-    headers: { "Authorization": `Bearer ${user_token}` }
+    method: "GET"
   })
     .then(response => response.json())
     .then(cardsData => {
@@ -723,7 +471,6 @@ function startRedoSession(subjectId) {
       showCard();
       decks_page.style.display = "flex";
       dashboard_page.style.display = "none";
-      upgrade_page.style.display = "none";
 
       subjects.style.display = "none";
        setTimeout(function () {
@@ -739,14 +486,13 @@ function startRedoSession(subjectId) {
 
 function loadDashboard() {
         fetch("http://127.0.0.1:8000/dashboard", {
-          method: "GET",
-          headers: {"Authorization": `Bearer ${user_token}`}})
+          method: "GET"})
         .then(response => response.json())
         .then(data => {
           deckList = document.getElementById("deckList")
           deckList.innerHTML = "";
           const greeting = document.getElementById("greeting")
-          greeting.textContent = `Welcome ${data.email}`
+          greeting.textContent = "Your progress"
           data.progress.forEach(subject => {
            const overview = document.createElement("div");
            overview.innerHTML = 
@@ -830,7 +576,6 @@ const Restart_button = document.createElement("button")
   Restart_button.addEventListener("click", function(e){
     fetch(`http://127.0.0.1:8000/restart/${current_subject}`, {
       method: "POST",
-      headers: {"Authorization": `Bearer ${user_token}`},
       body: JSON.stringify({subject_id: current_subject})
     })
     .then(response => response.json())
@@ -860,8 +605,7 @@ const Restart_button = document.createElement("button")
         incorrectCount = 0;
         updateScoreCounters();
         fetch(`http://127.0.0.1:8000/cards/${subject.id}`,{
-          method: "POST",
-          headers: {"Authorization": `Bearer ${user_token}`}})
+          method: "POST"})
           .then(response => response.json())
           .then(cardsData => {
             currentIndex = cardsData.currentIndex;
@@ -874,121 +618,13 @@ const Restart_button = document.createElement("button")
       });
     });
     
-const upgrade_button = document.getElementById("upgrade_button")
-  upgrade_button.addEventListener("click", function(e) {
-     fetch("http://127.0.0.1:8000/upgrade", {
-      method: "POST",
-      headers: {"Authorization" : `Bearer ${user_token}`}})   
-    .then(response => response.json())
-    .then(data => {
-    function successful_upgrade() {
-      const style = document.createElement('style');
-      style.textContent = `
-        .mini-popup {
-          position: fixed;
-          bottom: 20px;
-          right: 20px;
-          background: #ffffff;
-          border-radius: 8px;
-          padding: 12px 16px;
-          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-          display: flex;
-          align-items: center;
-          gap: 12px;
-          font-family: Arial, sans-serif;
-          font-size: 14px;
-          z-index: 9999;
-          border-left: 4px solid #28a745;
-        }
-        .mini-popup .close-btn {
-          background: none;
-          border: none;
-          font-size: 16px;
-          cursor: pointer;
-          color: #888;
-          margin-left: 8px;
-        }
-        .mini-popup .close-btn:hover {
-          color: #000;
-        }
-      `;
-      document.head.appendChild(style);
-
-      const popup = document.createElement('div');
-      popup.className = 'mini-popup';
-      popup.innerHTML = `
-        <span>✅ ${data.message}</span>
-        <button class="close-btn">&times;</button>
-      `;
-
-      upgrade_page.appendChild(popup);
-
-      popup.querySelector('.close-btn').addEventListener('click', () => {
-        popup.remove();
-      });}
-    successful_upgrade();
-    }
-    )
-  })
-const loginButton = document.getElementById("loginButton");
-const email = document.getElementById("email_user");
-const password = document.getElementById("password_user");
-const loginError = document.getElementById("loginError");
-const overlayEl = document.getElementById("overlay");
 const navbar = document.getElementById("navbar");
-const subjectsDiv = document.getElementById("subjects");
-
-renderSettingsAccess();
-
-loginButton.addEventListener("click", function (e) {
-  loginError.textContent = "";
-  fetch("http://127.0.0.1:8000/login", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ email: email.value, password: password.value })
-  })
-    .then(response => response.json())
-    .then(data => {
-      if (data.token) {
-        user_token = data.token;
-        renderSettingsAccess();
-        loadDashboard();
-        // close the modal
-        overlayEl.style.opacity = "0";
-        overlayEl.style.pointerEvents = "none";
-        setTimeout(function () {
-          overlayEl.style.display = "none";
-        }, 300);
-        // set up the dashboard
-
-      } else {
-        loginError.textContent = data.message;
-      }
-      
-    });
-});
 
 function updateStudyProgress() {
   const progressFill = document.getElementById("studyProgressFill");
   const percentage = (currentIndex / currentCards.length) * 100;
   progressFill.style.width = `${percentage}%`;
 }
-const email_signup = document.getElementById("email_user_signup");
-const password_signup = document.getElementById("password_user_signup");
-const signupButton = document.getElementById("signupButton");
-const signupMessage = document.getElementById("signupMessage");
-
-signupButton.addEventListener("click", function (e) {
-  fetch("http://127.0.0.1:8000/signup", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ email: email_signup.value, password: password_signup.value })
-  })
-    .then(response => response.json())
-    .then(data => {
-      signupMessage.textContent = data.message;
-    });
-});
 </script>
 </body>
 </html>

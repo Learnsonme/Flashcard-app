@@ -3,13 +3,7 @@ from models import Subject, engine, Card, Topic, User, Progress, Base
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy import text
 from pydantic import BaseModel
-from passlib.context import CryptContext
 from fastapi.responses import FileResponse
-from jose import jwt
-from dotenv import load_dotenv
-from fastapi import Depends, HTTPException
-from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
-import os
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
@@ -34,25 +28,26 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-security = HTTPBearer()
-load_dotenv()
-SECRET_KEY = os.getenv("SECRET_KEY")
-Algorithm = "HS256"
-
-class SignupRequest(BaseModel):
-    email: str
-    password: str
-
-class LoginRequest(BaseModel):
-    email: str
-    password: str
-
 class ProgressRequest(BaseModel):
     card_id: int
     correct: bool
 
-pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 Session = sessionmaker(bind=engine)
+
+GUEST_EMAIL = "guest"
+
+
+def get_guest_user_id():
+    """There is no login, so everyone uses one built-in guest user for progress."""
+    session = Session()
+    user = session.query(User).filter_by(email=GUEST_EMAIL).first()
+    if user is None:
+        user = User(email=GUEST_EMAIL, password_hash="")
+        session.add(user)
+        session.commit()
+    user_id = user.id
+    session.close()
+    return user_id
 
 
 @app.get("/")
@@ -72,12 +67,9 @@ def get_subjects():
 
 
 @app.post("/cards/{subject_id}")
-def get_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = Depends(security)):
+def get_cards(subject_id: int):
     session = Session()
-    token = credentials.credentials
-    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
-    user_id = decoded["user_id"]
-    user = session.query(User).filter_by(id=user_id).first()
+    user_id = get_guest_user_id()
     currentIndex = session.query(Card).join(Topic).join(Progress).filter(
         Topic.subject_id == subject_id
     ).filter(Progress.user_id == user_id).count()
@@ -86,42 +78,12 @@ def get_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = Depen
     for card in cards:
         cards_list.append({"id": card.id, "Question": card.question, "Answer": card.answer})
     session.close()
-    if not user.is_paid:
-        cards_list = cards_list[:10]
-    return {"cards_list": cards_list, "currentIndex": currentIndex, "is_paid": user.is_paid}
-
-
-@app.post("/signup")
-def signup(request: SignupRequest):
-    if len(request.password.encode("utf-8")) > 72:
-        return {"message": "Password is too long (max 72 characters)"}
-    session = Session()
-    hashed_password = pwd_context.hash(request.password)
-    session.add(User(email=request.email, password_hash=hashed_password))
-    session.commit()
-    return {"message": "User created!"}
-
-
-@app.post("/login")
-# test email: test@gmail.com password:testme1234
-def login(request: LoginRequest):
-    session = Session()
-    email_verify = session.query(User).filter_by(email=request.email).first()
-    if email_verify == None:
-        return {"message": "Email not found"}
-    password_check = pwd_context.verify(request.password, email_verify.password_hash)
-    if password_check:
-        login_token = jwt.encode({"user_id": email_verify.id}, key=SECRET_KEY, algorithm=Algorithm)
-        return {"message": "Successful login", "token": login_token}
-    else:
-        return {"message": "Invalid password"}
+    return {"cards_list": cards_list, "currentIndex": currentIndex}
 
 
 @app.post("/progress")
-def progress_tracking(request: ProgressRequest, credentials: HTTPAuthorizationCredentials = Depends(security)):
-    token = credentials.credentials
-    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
-    user_id = decoded["user_id"]
+def progress_tracking(request: ProgressRequest):
+    user_id = get_guest_user_id()
     session = Session()
     card_exist = session.query(Progress).filter_by(card_id=request.card_id, user_id=user_id).first()
     if card_exist == None:
@@ -143,11 +105,9 @@ def progress_tracking(request: ProgressRequest, credentials: HTTPAuthorizationCr
 
 
 @app.get("/dashboard")
-def subject_completion(credentials: HTTPAuthorizationCredentials = Depends(security)):
+def subject_completion():
     progress_report = []
-    token = credentials.credentials
-    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
-    user_id = decoded["user_id"]
+    user_id = get_guest_user_id()
     session = Session()
     subjects = session.query(Subject).all()
     for subject in subjects:
@@ -168,16 +128,13 @@ def subject_completion(credentials: HTTPAuthorizationCredentials = Depends(secur
             "total": total_cards,
             "mistakes": total_mistakes
         })
-    user = session.query(User).filter(User.id == user_id).first()
     session.close()
-    return {"email": user.email, "progress": progress_report}
+    return {"progress": progress_report}
 
 
 @app.get("/redo/{subject_id}")
-def get_redo_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = Depends(security)):
-    token = credentials.credentials
-    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
-    user_id = decoded["user_id"]
+def get_redo_cards(subject_id: int):
+    user_id = get_guest_user_id()
     session = Session()
     wrong_cards = session.query(Card).join(Topic).join(Progress, Progress.card_id == Card.id).filter(
         Topic.subject_id == subject_id,
@@ -190,10 +147,8 @@ def get_redo_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = 
 
 
 @app.post("/restart/{subject_id}")
-def reshuffle_cards(subject_id: int, credentials: HTTPAuthorizationCredentials = Depends(security)):
-    token = credentials.credentials
-    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
-    user_id = decoded["user_id"]
+def reshuffle_cards(subject_id: int):
+    user_id = get_guest_user_id()
     session = Session()
     card_ids = session.query(Card.id).join(Topic).filter(Topic.subject_id == subject_id)
     cards_id = [c[0] for c in card_ids]
@@ -205,16 +160,3 @@ def reshuffle_cards(subject_id: int, credentials: HTTPAuthorizationCredentials =
     session.close()
     return {"message": "Deck restarted!"}
 
-
-@app.post("/upgrade")
-def user_upgrade(credentials: HTTPAuthorizationCredentials = Depends(security)):
-    token = credentials.credentials
-    decoded = jwt.decode(token, SECRET_KEY, algorithms=[Algorithm])
-    user_id = decoded["user_id"]
-    session = Session()
-    user = session.query(User).filter(User.id == user_id).first()
-    user.is_paid = True
-    session.add(user)
-    session.commit()
-    session.close()
-    return {"message": "You're now a paid member!"}
