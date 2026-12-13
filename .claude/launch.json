@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "flashcards",
-      "runtimeExecutable": ".venv/bin/uvicorn",
-      "runtimeArgs": ["main:app", "--port", "8000"],
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8000"],
       "port": 8000
     }
   ]

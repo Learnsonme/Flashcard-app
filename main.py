@@ -52,7 +52,7 @@ def get_guest_user_id():
 
 @app.get("/")
 def read_root():
-    return FileResponse("app.html")
+    return FileResponse("index.html")
 
 
 @app.get("/subjects")
